@@ -1,4 +1,3 @@
-
 [
   {
     "id": "2d-doggy",
@@ -13,57 +12,1497 @@
     "rarity": "Legendary"
   },
   {
-    "id": "abyssinian-cat",
-    "nameEn": "Abyssinian Cat",
-    "nameEs": "Gato abisinio",
-    "rarity": "Rare"
-  },
-  {
     "id": "aestus",
     "nameEn": "Aestus",
     "nameEs": "Aestus",
     "rarity": "Legendary"
   },
   {
-    "id": "african-wild-dog",
-    "nameEn": "African Wild Dog",
-    "nameEs": "Perro salvaje africano",
-    "rarity": "Ultra-Rare"
-  },
-  {
-    "id": "albatross",
-    "nameEn": "Albatross",
-    "nameEs": "Albatros",
-    "rarity": "Ultra-Rare"
-  },
-  {
-    "id": "albino-bat",
-    "nameEn": "Albino Bat",
-    "nameEs": "Murciélago albino",
-    "rarity": "Ultra-Rare"
-  },
-  {
     "id": "albino-gorilla",
     "nameEn": "Albino Gorilla",
-    "nameEs": "Gorila albino",
+    "nameEs": "Albino Gorilla",
     "rarity": "Legendary"
   },
   {
     "id": "albino-monkey",
     "nameEn": "Albino Monkey",
-    "nameEs": "Mono albino",
+    "nameEs": "Albino Monkey",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "angus-bull",
+    "nameEn": "Angus Bull",
+    "nameEs": "Angus Bull",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "arctic-dusk-dragon",
+    "nameEn": "Arctic Dusk Dragon",
+    "nameEs": "Arctic Dusk Dragon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "arctic-reindeer",
+    "nameEn": "Arctic Reindeer",
+    "nameEs": "Arctic Reindeer",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "aurora-fox",
+    "nameEn": "Aurora Fox",
+    "nameEs": "Aurora Fox",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "axolotl",
+    "nameEn": "Axolotl",
+    "nameEs": "Axolotl",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "baku",
+    "nameEn": "Baku",
+    "nameEs": "Baku",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "ballet-swan",
+    "nameEn": "Ballet Swan",
+    "nameEs": "Ballet Swan",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "balloon-unicorn",
+    "nameEn": "Balloon Unicorn",
+    "nameEs": "Balloon Unicorn",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "bat-dragon",
+    "nameEn": "Bat Dragon",
+    "nameEs": "Bat Dragon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "berry-cool-cube",
+    "nameEn": "Berry Cool Cube",
+    "nameEs": "Berry Cool Cube",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "billy-goat",
+    "nameEn": "Billy Goat",
+    "nameEs": "Billy Goat",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "black-widow",
+    "nameEn": "Black Widow",
+    "nameEs": "Black Widow",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "black-chested-pheasant",
+    "nameEn": "Black-Chested Pheasant",
+    "nameEs": "Black-Chested Pheasant",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "blazing-lion",
+    "nameEn": "Blazing Lion",
+    "nameEs": "Blazing Lion",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "blue-betta-fish",
+    "nameEn": "Blue Betta Fish",
+    "nameEs": "Blue Betta Fish",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "blue-whale",
+    "nameEn": "Blue Whale",
+    "nameEs": "Blue Whale",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "bubblegeist-pet",
+    "nameEn": "Bubblegeist (Pet)",
+    "nameEs": "Bubblegeist (Pet)",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "bush-elephant",
+    "nameEn": "Bush Elephant",
+    "nameEs": "Bush Elephant",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "cactus-friend",
+    "nameEn": "Cactus Friend",
+    "nameEs": "Cactus Friend",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "caelum-cervi",
+    "nameEn": "Caelum Cervi",
+    "nameEs": "Caelum Cervi",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "candicorn",
+    "nameEn": "Candicorn",
+    "nameEs": "Candicorn",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "candy-hare",
+    "nameEn": "Candy Hare",
+    "nameEs": "Candy Hare",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "candyfloss-chick",
+    "nameEn": "Candyfloss Chick",
+    "nameEs": "Candyfloss Chick",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "cerberus",
+    "nameEn": "Cerberus",
+    "nameEs": "Cerberus",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "chameleon",
+    "nameEn": "Chameleon",
+    "nameEs": "Chameleon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "cheetah",
+    "nameEn": "Cheetah",
+    "nameEs": "Cheetah",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "chimera",
+    "nameEn": "Chimera",
+    "nameEs": "Chimera",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "chocolate-chip-bat-dragon",
+    "nameEn": "Chocolate Chip Bat Dragon",
+    "nameEs": "Chocolate Chip Bat Dragon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "christmas-spirit",
+    "nameEn": "Christmas Spirit",
+    "nameEs": "Christmas Spirit",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "cobra",
+    "nameEn": "Cobra",
+    "nameEs": "Cobra",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "coconut-friend",
+    "nameEn": "Coconut Friend",
+    "nameEs": "Coconut Friend",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "copycat",
+    "nameEn": "Copycat",
+    "nameEs": "Copycat",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "corn-doggo",
+    "nameEn": "Corn Doggo",
+    "nameEs": "Corn Doggo",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "criosphinx",
+    "nameEn": "Criosphinx",
+    "nameEs": "Criosphinx",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "crow",
+    "nameEn": "Crow",
+    "nameEs": "Crow",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "cryptid",
+    "nameEn": "Cryptid",
+    "nameEs": "Cryptid",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "cuddly-candle",
+    "nameEn": "Cuddly Candle",
+    "nameEs": "Cuddly Candle",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "cupid-dragon",
+    "nameEn": "Cupid Dragon",
+    "nameEs": "Cupid Dragon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "dancing-dragon",
+    "nameEn": "Dancing Dragon",
+    "nameEs": "Dancing Dragon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "dango-penguins",
+    "nameEn": "Dango Penguins",
+    "nameEs": "Dango Penguins",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "dark-choccybunny",
+    "nameEn": "Dark Choccybunny",
+    "nameEs": "Dark Choccybunny",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "diamond-albatross",
+    "nameEn": "Diamond Albatross",
+    "nameEs": "Diamond Albatross",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "diamond-amazon",
+    "nameEn": "Diamond Amazon",
+    "nameEs": "Diamond Amazon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "diamond-butterfly",
+    "nameEn": "Diamond Butterfly",
+    "nameEs": "Diamond Butterfly",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "diamond-dragon",
+    "nameEn": "Diamond Dragon",
+    "nameEs": "Diamond Dragon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "diamond-griffin",
+    "nameEn": "Diamond Griffin",
+    "nameEs": "Diamond Griffin",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "diamond-hamster",
+    "nameEn": "Diamond Hamster",
+    "nameEs": "Diamond Hamster",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "diamond-hummingbird",
+    "nameEn": "Diamond Hummingbird",
+    "nameEs": "Diamond Hummingbird",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "diamond-king-penguin",
+    "nameEn": "Diamond King Penguin",
+    "nameEs": "Diamond King Penguin",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "diamond-ladybug",
+    "nameEn": "Diamond Ladybug",
+    "nameEs": "Diamond Ladybug",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "diamond-mahi-mahi",
+    "nameEn": "Diamond Mahi Mahi",
+    "nameEs": "Diamond Mahi Mahi",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "diamond-unicorn",
+    "nameEn": "Diamond Unicorn",
+    "nameEs": "Diamond Unicorn",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "dimension-drifter",
+    "nameEn": "Dimension Drifter",
+    "nameEs": "Dimension Drifter",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "dimorphodon",
+    "nameEn": "Dimorphodon",
+    "nameEs": "Dimorphodon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "dire-stag",
+    "nameEn": "Dire Stag",
+    "nameEs": "Dire Stag",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "dodo",
+    "nameEn": "Dodo",
+    "nameEs": "Dodo",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "dracula-parrot",
+    "nameEn": "Dracula Parrot",
+    "nameEs": "Dracula Parrot",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "dragon",
+    "nameEn": "Dragon",
+    "nameEs": "Dragon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "dragonfly",
+    "nameEn": "Dragonfly",
+    "nameEs": "Dragonfly",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "dragonfruit-fox-pet",
+    "nameEn": "Dragonfruit Fox (Pet)",
+    "nameEs": "Dragonfruit Fox (Pet)",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "easter-bunny",
+    "nameEn": "Easter Bunny",
+    "nameEs": "Easter Bunny",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "emberlight",
+    "nameEn": "Emberlight",
+    "nameEs": "Emberlight",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "emperor-gorilla",
+    "nameEn": "Emperor Gorilla",
+    "nameEs": "Emperor Gorilla",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "evil-chick",
+    "nameEn": "Evil Chick",
+    "nameEs": "Evil Chick",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "evil-unicorn",
+    "nameEn": "Evil Unicorn",
+    "nameEs": "Evil Unicorn",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "fairy-bat-dragon",
+    "nameEn": "Fairy Bat Dragon",
+    "nameEs": "Fairy Bat Dragon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "fallow-deer",
+    "nameEn": "Fallow Deer",
+    "nameEs": "Fallow Deer",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "field-mouse",
+    "nameEn": "Field Mouse",
+    "nameEs": "Field Mouse",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "fire-mare",
+    "nameEn": "Fire Mare",
+    "nameEs": "Fire Mare",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "fire-stallion",
+    "nameEn": "Fire Stallion",
+    "nameEs": "Fire Stallion",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "firefly",
+    "nameEn": "Firefly",
+    "nameEs": "Firefly",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "fleur-de-ice",
+    "nameEn": "Fleur De Ice",
+    "nameEs": "Fleur De Ice",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "frost-dragon",
+    "nameEn": "Frost Dragon",
+    "nameEs": "Frost Dragon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "frost-fury-pet",
+    "nameEn": "Frost Fury (Pet)",
+    "nameEs": "Frost Fury (Pet)",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "frost-phoenix",
+    "nameEn": "Frost Phoenix",
+    "nameEs": "Frost Phoenix",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "frost-unicorn",
+    "nameEn": "Frost Unicorn",
+    "nameEs": "Frost Unicorn",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "frostbite-bear",
+    "nameEn": "Frostbite Bear",
+    "nameEs": "Frostbite Bear",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "frostclaw",
+    "nameEn": "Frostclaw",
+    "nameEs": "Frostclaw",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "gargoyle",
+    "nameEn": "Gargoyle",
+    "nameEs": "Gargoyle",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "giant-gold-scarab",
+    "nameEn": "Giant Gold Scarab",
+    "nameEs": "Giant Gold Scarab",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "giant-panda",
+    "nameEn": "Giant Panda",
+    "nameEs": "Giant Panda",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "gilded-snake",
+    "nameEn": "Gilded Snake",
+    "nameEs": "Gilded Snake",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "giraffe",
+    "nameEn": "Giraffe",
+    "nameEs": "Giraffe",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "glacier-kitsune",
+    "nameEn": "Glacier Kitsune",
+    "nameEs": "Glacier Kitsune",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "glormy-crab",
+    "nameEn": "Glormy Crab",
+    "nameEs": "Glormy Crab",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "glormy-dolphin",
+    "nameEn": "Glormy Dolphin",
+    "nameEs": "Glormy Dolphin",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "glormy-hound",
+    "nameEn": "Glormy Hound",
+    "nameEs": "Glormy Hound",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "glormy-leo",
+    "nameEn": "Glormy Leo",
+    "nameEs": "Glormy Leo",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "golden-albatross",
+    "nameEn": "Golden Albatross",
+    "nameEs": "Golden Albatross",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "golden-chow-chow",
+    "nameEn": "Golden Chow-Chow",
+    "nameEs": "Golden Chow-Chow",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "golden-dragon",
+    "nameEn": "Golden Dragon",
+    "nameEs": "Golden Dragon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "golden-griffin",
+    "nameEn": "Golden Griffin",
+    "nameEs": "Golden Griffin",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "golden-hamster",
+    "nameEn": "Golden Hamster",
+    "nameEs": "Golden Hamster",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "golden-hummingbird",
+    "nameEn": "Golden Hummingbird",
+    "nameEs": "Golden Hummingbird",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "golden-king-penguin",
+    "nameEn": "Golden King Penguin",
+    "nameEs": "Golden King Penguin",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "golden-ladybug",
+    "nameEn": "Golden Ladybug",
+    "nameEs": "Golden Ladybug",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "golden-penguin",
+    "nameEn": "Golden Penguin",
+    "nameEs": "Golden Penguin",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "golden-rat",
+    "nameEn": "Golden Rat",
+    "nameEs": "Golden Rat",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "golden-tortoise-beetle",
+    "nameEn": "Golden Tortoise Beetle",
+    "nameEs": "Golden Tortoise Beetle",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "golden-walrus",
+    "nameEn": "Golden Walrus",
+    "nameEs": "Golden Walrus",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "goldhorn",
+    "nameEn": "Goldhorn",
+    "nameEs": "Goldhorn",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "green-butterfly",
+    "nameEn": "Green Butterfly",
+    "nameEs": "Green Butterfly",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "green-chested-pheasant",
+    "nameEn": "Green-Chested Pheasant",
+    "nameEs": "Green-Chested Pheasant",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "griffin",
+    "nameEn": "Griffin",
+    "nameEs": "Griffin",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "grim-dragon",
+    "nameEn": "Grim Dragon",
+    "nameEs": "Grim Dragon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "guardian-lion",
+    "nameEn": "Guardian Lion",
+    "nameEs": "Guardian Lion",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "haetae",
+    "nameEn": "Haetae",
+    "nameEs": "Haetae",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "halloween-golden-mummy-cat",
+    "nameEn": "Halloween Golden Mummy Cat",
+    "nameEs": "Halloween Golden Mummy Cat",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "halloween-white-ghost-dragon",
+    "nameEn": "Halloween White Ghost Dragon",
+    "nameEs": "Halloween White Ghost Dragon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "hawk",
+    "nameEn": "Hawk",
+    "nameEs": "Hawk",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "hero-gibbon",
+    "nameEn": "Hero Gibbon",
+    "nameEs": "Hero Gibbon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "hippogriff",
+    "nameEn": "Hippogriff",
+    "nameEs": "Hippogriff",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "hot-doggo",
+    "nameEn": "Hot Doggo",
+    "nameEs": "Hot Doggo",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "huntsman-robin",
+    "nameEn": "Huntsman Robin",
+    "nameEs": "Huntsman Robin",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "ice-golem",
+    "nameEn": "Ice Golem",
+    "nameEs": "Ice Golem",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "ice-moth-dragon",
+    "nameEn": "Ice Moth Dragon",
+    "nameEs": "Ice Moth Dragon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "influencer-gibbon",
+    "nameEn": "Influencer Gibbon",
+    "nameEs": "Influencer Gibbon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "jekyll-hydra",
+    "nameEn": "Jekyll Hydra",
+    "nameEs": "Jekyll Hydra",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "jester-dragon",
+    "nameEn": "Jester Dragon",
+    "nameEs": "Jester Dragon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "jousting-horse",
+    "nameEn": "Jousting Horse",
+    "nameEs": "Jousting Horse",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "kangaroo",
+    "nameEn": "Kangaroo",
+    "nameEs": "Kangaroo",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "kelp-captain",
+    "nameEn": "Kelp Captain",
+    "nameEs": "Kelp Captain",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "kitsune",
+    "nameEn": "Kitsune",
+    "nameEs": "Kitsune",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "kitty-bat",
+    "nameEn": "Kitty Bat",
+    "nameEs": "Kitty Bat",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "kraken",
+    "nameEn": "Kraken",
+    "nameEs": "Kraken",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "latte-kitsune",
+    "nameEn": "Latte Kitsune",
+    "nameEs": "Latte Kitsune",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "lava-dragon",
+    "nameEn": "Lava Dragon",
+    "nameEs": "Lava Dragon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "lava-wolf",
+    "nameEn": "Lava Wolf",
+    "nameEs": "Lava Wolf",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "lavender-dragon",
+    "nameEn": "Lavender Dragon",
+    "nameEs": "Lavender Dragon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "leviathan",
+    "nameEn": "Leviathan",
+    "nameEs": "Leviathan",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "lunar-gold-tiger",
+    "nameEn": "Lunar Gold Tiger",
+    "nameEs": "Lunar Gold Tiger",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "lunar-moon-bear",
+    "nameEn": "Lunar Moon Bear",
+    "nameEs": "Lunar Moon Bear",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "majestic-pony",
+    "nameEn": "Majestic Pony",
+    "nameEs": "Majestic Pony",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "maneki-neko",
+    "nameEn": "Maneki-Neko",
+    "nameEs": "Maneki-Neko",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "matcha-cat",
+    "nameEn": "Matcha Cat",
+    "nameEs": "Matcha Cat",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "mecha-meow",
+    "nameEn": "Mecha Meow",
+    "nameEs": "Mecha Meow",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "mechapup",
+    "nameEn": "Mechapup",
+    "nameEs": "Mechapup",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "mermicorn",
+    "nameEn": "Mermicorn",
+    "nameEs": "Mermicorn",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "metal-ox",
+    "nameEn": "Metal Ox",
+    "nameEs": "Metal Ox",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "midnight-dragon",
+    "nameEn": "Midnight Dragon",
+    "nameEs": "Midnight Dragon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "mochi-meow",
+    "nameEn": "Mochi Meow",
+    "nameEs": "Mochi Meow",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "monkey-king-pet",
+    "nameEn": "Monkey King (Pet)",
+    "nameEs": "Monkey King (Pet)",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "moonbeam-butterfly",
+    "nameEn": "Moonbeam Butterfly",
+    "nameEs": "Moonbeam Butterfly",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "moonbeam-peacock",
+    "nameEn": "Moonbeam Peacock",
+    "nameEs": "Moonbeam Peacock",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "moose-calf",
+    "nameEn": "Moose Calf",
+    "nameEs": "Moose Calf",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "mushroom-friend",
+    "nameEn": "Mushroom Friend",
+    "nameEs": "Mushroom Friend",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "naga-dragon",
+    "nameEn": "Naga Dragon",
+    "nameEs": "Naga Dragon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "naughty-mistletroll",
+    "nameEn": "Naughty Mistletroll",
+    "nameEs": "Naughty Mistletroll",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "nessie",
+    "nameEn": "Nessie",
+    "nameEs": "Nessie",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "ninja-monkey-pet",
+    "nameEn": "Ninja Monkey (Pet)",
+    "nameEs": "Ninja Monkey (Pet)",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "oakee-wizard",
+    "nameEn": "Oakee Wizard",
+    "nameEs": "Oakee Wizard",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "octopus",
+    "nameEn": "Octopus",
+    "nameEs": "Octopus",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "orchid-butterfly",
+    "nameEn": "Orchid Butterfly",
+    "nameEs": "Orchid Butterfly",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "owl",
+    "nameEn": "Owl",
+    "nameEs": "Owl",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "owlbear",
+    "nameEn": "Owlbear",
+    "nameEs": "Owlbear",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "papa-moose",
+    "nameEn": "Papa Moose",
+    "nameEs": "Papa Moose",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "parrot",
+    "nameEn": "Parrot",
+    "nameEs": "Parrot",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "peach-owl",
+    "nameEn": "Peach Owl",
+    "nameEs": "Peach Owl",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "peacock",
+    "nameEn": "Peacock",
+    "nameEs": "Peacock",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "peahen",
+    "nameEn": "Peahen",
+    "nameEs": "Peahen",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "phantom-dragon",
+    "nameEn": "Phantom Dragon",
+    "nameEs": "Phantom Dragon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "pirate-ghost-capuchin-monkey-pet",
+    "nameEn": "Pirate Ghost Capuchin Monkey (Pet)",
+    "nameEs": "Pirate Ghost Capuchin Monkey (Pet)",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "pirate-hermit-crab",
+    "nameEn": "Pirate Hermit Crab",
+    "nameEs": "Pirate Hermit Crab",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "priceless-shrimp",
+    "nameEn": "Priceless Shrimp",
+    "nameEs": "Priceless Shrimp",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "primal-kaijunior",
+    "nameEn": "Primal Kaijunior",
+    "nameEs": "Primal Kaijunior",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "princess-capuchin-monkey-pet",
+    "nameEn": "Princess Capuchin Monkey (Pet)",
+    "nameEs": "Princess Capuchin Monkey (Pet)",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "prismatic-butterfly",
+    "nameEn": "Prismatic Butterfly",
+    "nameEs": "Prismatic Butterfly",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "purrowl",
+    "nameEn": "Purrowl",
+    "nameEs": "Purrowl",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "quetzalcoatl",
+    "nameEn": "Quetzalcoatl",
+    "nameEs": "Quetzalcoatl",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "rainbow-dragon",
+    "nameEn": "Rainbow Dragon",
+    "nameEs": "Rainbow Dragon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "red-dutch-guinea-pig",
+    "nameEn": "Red Dutch Guinea Pig",
+    "nameEs": "Red Dutch Guinea Pig",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "robo-dog",
+    "nameEn": "Robo Dog",
+    "nameEs": "Robo Dog",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "rose-dragon",
+    "nameEn": "Rose Dragon",
+    "nameEs": "Rose Dragon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "rosy-maple-moth",
+    "nameEn": "Rosy Maple Moth",
+    "nameEs": "Rosy Maple Moth",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "royal-capuchin-monkey",
+    "nameEn": "Royal Capuchin Monkey",
+    "nameEs": "Royal Capuchin Monkey",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "royal-mistletroll",
+    "nameEn": "Royal Mistletroll",
+    "nameEs": "Royal Mistletroll",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "sakura-spirit",
+    "nameEn": "Sakura Spirit",
+    "nameEs": "Sakura Spirit",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "scarebear",
+    "nameEn": "Scarebear",
+    "nameEs": "Scarebear",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "scarecrow-crow",
+    "nameEn": "Scarecrow Crow",
+    "nameEs": "Scarecrow Crow",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "scorching-kaijunior",
+    "nameEn": "Scorching Kaijunior",
+    "nameEs": "Scorching Kaijunior",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "sea-turtle",
+    "nameEn": "Sea Turtle",
+    "nameEs": "Sea Turtle",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "shadow-dragon",
+    "nameEn": "Shadow Dragon",
+    "nameEs": "Shadow Dragon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "shark",
+    "nameEn": "Shark",
+    "nameEs": "Shark",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "shark-puppy",
+    "nameEn": "Shark Puppy",
+    "nameEs": "Shark Puppy",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "shetland-pony-light-brown",
+    "nameEn": "Shetland Pony Light Brown",
+    "nameEs": "Shetland Pony Light Brown",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "silverback-gorilla",
+    "nameEn": "Silverback Gorilla",
+    "nameEs": "Silverback Gorilla",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "skele-rex",
+    "nameEn": "Skele-Rex",
+    "nameEs": "Skele-Rex",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "skelicorn",
+    "nameEn": "Skelicorn",
+    "nameEs": "Skelicorn",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "slimingo",
+    "nameEn": "Slimingo",
+    "nameEs": "Slimingo",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "snow-owl",
+    "nameEn": "Snow Owl",
+    "nameEs": "Snow Owl",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "solaris",
+    "nameEn": "Solaris",
+    "nameEs": "Solaris",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "spinosaurus",
+    "nameEn": "Spinosaurus",
+    "nameEs": "Spinosaurus",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "squid",
+    "nameEn": "Squid",
+    "nameEs": "Squid",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "strawberry-penguin",
+    "nameEn": "Strawberry Penguin",
+    "nameEs": "Strawberry Penguin",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "strawberry-shortcake-bat-dragon",
+    "nameEn": "Strawberry Shortcake Bat Dragon",
+    "nameEs": "Strawberry Shortcake Bat Dragon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "strawberry-shortcake-ducky",
+    "nameEn": "Strawberry Shortcake Ducky",
+    "nameEs": "Strawberry Shortcake Ducky",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "strawberry-tortle",
+    "nameEn": "Strawberry Tortle",
+    "nameEs": "Strawberry Tortle",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "stray-cat-dragon",
+    "nameEn": "Stray Cat Dragon",
+    "nameEs": "Stray Cat Dragon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "striped-eggy",
+    "nameEn": "Striped Eggy",
+    "nameEs": "Striped Eggy",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "sugar-axolotl",
+    "nameEn": "Sugar Axolotl",
+    "nameEs": "Sugar Axolotl",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "sugar-glider",
+    "nameEn": "Sugar Glider",
+    "nameEs": "Sugar Glider",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "sunglider",
+    "nameEn": "Sunglider",
+    "nameEs": "Sunglider",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "sunrise-duckling",
+    "nameEn": "Sunrise Duckling",
+    "nameEs": "Sunrise Duckling",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "super-saru",
+    "nameEn": "Super Saru",
+    "nameEs": "Super Saru",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "sushi-penguin",
+    "nameEn": "Sushi Penguin",
+    "nameEs": "Sushi Penguin",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "t-rex",
+    "nameEn": "T-Rex",
+    "nameEs": "T-Rex",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "tealwood-monster",
+    "nameEn": "Tealwood Monster",
+    "nameEs": "Tealwood Monster",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "temple-friend",
+    "nameEn": "Temple Friend",
+    "nameEs": "Temple Friend",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "three-blind-mice",
+    "nameEn": "Three Blind Mice",
+    "nameEs": "Three Blind Mice",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "tio-de-nadal",
+    "nameEn": "Tió De Nadal",
+    "nameEs": "Tió De Nadal",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "tortoiseshell-guinea-pig",
+    "nameEn": "Tortoiseshell Guinea Pig",
+    "nameEs": "Tortoiseshell Guinea Pig",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "tree-kangaroo",
+    "nameEn": "Tree Kangaroo",
+    "nameEs": "Tree Kangaroo",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "turtle",
+    "nameEn": "Turtle",
+    "nameEs": "Turtle",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "undead-jousting-horse",
+    "nameEn": "Undead Jousting Horse",
+    "nameEs": "Undead Jousting Horse",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "unicorn",
+    "nameEn": "Unicorn",
+    "nameEs": "Unicorn",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "vampire-dragon",
+    "nameEn": "Vampire Dragon",
+    "nameEs": "Vampire Dragon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "vanilla-penguin",
+    "nameEn": "Vanilla Penguin",
+    "nameEs": "Vanilla Penguin",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "velocirooster",
+    "nameEn": "Velocirooster",
+    "nameEs": "Velocirooster",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "villain-gibbon",
+    "nameEn": "Villain Gibbon",
+    "nameEs": "Villain Gibbon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "violet-butterfly",
+    "nameEn": "Violet Butterfly",
+    "nameEs": "Violet Butterfly",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "volcanic-rhino",
+    "nameEn": "Volcanic Rhino",
+    "nameEs": "Volcanic Rhino",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "werewolf",
+    "nameEn": "Werewolf",
+    "nameEs": "Werewolf",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "white-amazon",
+    "nameEn": "White Amazon",
+    "nameEs": "White Amazon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "winged-tiger",
+    "nameEn": "Winged Tiger",
+    "nameEs": "Winged Tiger",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "winter-buck",
+    "nameEn": "Winter Buck",
+    "nameEs": "Winter Buck",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "yule-log-dog",
+    "nameEn": "Yule Log Dog",
+    "nameEs": "Yule Log Dog",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "zodiac-minion-chick",
+    "nameEn": "Zodiac Minion Chick",
+    "nameEs": "Zodiac Minion Chick",
     "rarity": "Legendary"
   },
   {
     "id": "alicorn",
     "nameEn": "Alicorn",
-    "nameEs": "Alicornio",
+    "nameEs": "Alicorn",
     "rarity": "Legendary"
+  },
+  {
+    "id": "amethyst-penguin",
+    "nameEn": "Amethyst Penguin",
+    "nameEs": "Amethyst Penguin",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "ancient-dragon",
+    "nameEn": "Ancient Dragon",
+    "nameEs": "Ancient Dragon",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "apple-owl",
+    "nameEn": "Apple Owl",
+    "nameEs": "Apple Owl",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "astronaut-gorilla",
+    "nameEn": "Astronaut Gorilla",
+    "nameEs": "Astronaut Gorilla",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "black-chow-chow",
+    "nameEn": "Black Chow-Chow",
+    "nameEs": "Black Chow-Chow",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "capricorn",
+    "nameEn": "Capricorn",
+    "nameEs": "Capricorn",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "chocolate-chow-chow",
+    "nameEn": "Chocolate Chow-Chow",
+    "nameEs": "Chocolate Chow-Chow",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "golden-unicorn",
+    "nameEn": "Golden Unicorn",
+    "nameEs": "Golden Unicorn",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "king-bee",
+    "nameEn": "King Bee",
+    "nameEs": "King Bee",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "kiwi-kiwi",
+    "nameEn": "Kiwi Kiwi",
+    "nameEs": "Kiwi Kiwi",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "phoenix",
+    "nameEn": "Phoenix",
+    "nameEs": "Phoenix",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "pineapple-owl",
+    "nameEn": "Pineapple Owl",
+    "nameEs": "Pineapple Owl",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "queen-bee",
+    "nameEn": "Queen Bee",
+    "nameEs": "Queen Bee",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "winged-horse",
+    "nameEn": "Winged Horse",
+    "nameEs": "Winged Horse",
+    "rarity": "Legendary"
+  },
+  {
+    "id": "african-wild-dog",
+    "nameEn": "African Wild Dog",
+    "nameEs": "African Wild Dog",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "albatross",
+    "nameEn": "Albatross",
+    "nameEs": "Albatross",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "albino-bat",
+    "nameEn": "Albino Bat",
+    "nameEs": "Albino Bat",
+    "rarity": "Ultra-Rare"
   },
   {
     "id": "alley-cat",
     "nameEn": "Alley Cat",
-    "nameEs": "Gato callejero",
+    "nameEs": "Alley Cat",
     "rarity": "Ultra-Rare"
   },
   {
@@ -73,21 +1512,3135 @@
     "rarity": "Ultra-Rare"
   },
   {
+    "id": "angus-calf",
+    "nameEn": "Angus Calf",
+    "nameEs": "Angus Calf",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "arctic-fox",
+    "nameEn": "Arctic Fox",
+    "nameEs": "Arctic Fox",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "badger",
+    "nameEn": "Badger",
+    "nameEs": "Badger",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "bald-eagle",
+    "nameEn": "Bald Eagle",
+    "nameEs": "Bald Eagle",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "bauble-buddies",
+    "nameEn": "Bauble Buddies",
+    "nameEs": "Bauble Buddies",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "binturong",
+    "nameEn": "Binturong",
+    "nameEs": "Binturong",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "black-kite",
+    "nameEn": "Black Kite",
+    "nameEs": "Black Kite",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "black-macaque",
+    "nameEn": "Black Macaque",
+    "nameEs": "Black Macaque",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "black-springer-spaniel",
+    "nameEn": "Black Springer Spaniel",
+    "nameEs": "Black Springer Spaniel",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "black-footed-ferret",
+    "nameEn": "Black-Footed Ferret",
+    "nameEs": "Black-Footed Ferret",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "blue-ringed-octopus",
+    "nameEn": "Blue Ringed Octopus",
+    "nameEs": "Blue Ringed Octopus",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "bobageist-pet",
+    "nameEn": "Bobageist (Pet)",
+    "nameEs": "Bobageist (Pet)",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "brown-springer-spaniel",
+    "nameEn": "Brown Springer Spaniel",
+    "nameEs": "Brown Springer Spaniel",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "brown-chested-pheasant",
+    "nameEn": "Brown-Chested Pheasant",
+    "nameEs": "Brown-Chested Pheasant",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "bunny-swirl",
+    "nameEn": "Bunny Swirl",
+    "nameEs": "Bunny Swirl",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "burger-bear",
+    "nameEn": "Burger Bear",
+    "nameEs": "Burger Bear",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "burning-bunny",
+    "nameEn": "Burning Bunny",
+    "nameEs": "Burning Bunny",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "business-monkey-pet",
+    "nameEn": "Business Monkey (Pet)",
+    "nameEs": "Business Monkey (Pet)",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "cabbit",
+    "nameEn": "Cabbit",
+    "nameEs": "Cabbit",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "cake-friend",
+    "nameEn": "Cake Friend",
+    "nameEs": "Cake Friend",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "candy-cane-snail",
+    "nameEn": "Candy Cane Snail",
+    "nameEs": "Candy Cane Snail",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "caterpillar",
+    "nameEn": "Caterpillar",
+    "nameEs": "Caterpillar",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "chilling-spider",
+    "nameEn": "Chilling Spider",
+    "nameEs": "Chilling Spider",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "christmas-pudding-pup",
+    "nameEn": "Christmas Pudding Pup",
+    "nameEs": "Christmas Pudding Pup",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "clownfish",
+    "nameEn": "Clownfish",
+    "nameEs": "Clownfish",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "cold-cube",
+    "nameEn": "Cold Cube",
+    "nameEs": "Cold Cube",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "cozy-mistletroll",
+    "nameEn": "Cozy Mistletroll",
+    "nameEs": "Cozy Mistletroll",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "crimson-cape",
+    "nameEn": "Crimson Cape",
+    "nameEs": "Crimson Cape",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "crocodile",
+    "nameEn": "Crocodile",
+    "nameEs": "Crocodile",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "dalmatian",
+    "nameEn": "Dalmatian",
+    "nameEs": "Dalmatian",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "deathstalker-scorpion",
+    "nameEn": "Deathstalker Scorpion",
+    "nameEs": "Deathstalker Scorpion",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "deinonychus",
+    "nameEn": "Deinonychus",
+    "nameEs": "Deinonychus",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "dire-wolf",
+    "nameEn": "Dire Wolf",
+    "nameEs": "Dire Wolf",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "ehecatl",
+    "nameEn": "Ehecatl",
+    "nameEs": "Ehecatl",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "elasmosaurus",
+    "nameEn": "Elasmosaurus",
+    "nameEs": "Elasmosaurus",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "evil-basilisk",
+    "nameEn": "Evil Basilisk",
+    "nameEs": "Evil Basilisk",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "evil-chickatrice",
+    "nameEn": "Evil Chickatrice",
+    "nameEs": "Evil Chickatrice",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "fanghorn-tortoise",
+    "nameEn": "Fanghorn Tortoise",
+    "nameEs": "Fanghorn Tortoise",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "fire-foal",
+    "nameEn": "Fire Foal",
+    "nameEs": "Fire Foal",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "firefighter-gibbon",
+    "nameEn": "Firefighter Gibbon",
+    "nameEs": "Firefighter Gibbon",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "flaming-fox",
+    "nameEn": "Flaming Fox",
+    "nameEs": "Flaming Fox",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "flamingo",
+    "nameEn": "Flamingo",
+    "nameEs": "Flamingo",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "floral-eggy",
+    "nameEn": "Floral Eggy",
+    "nameEs": "Floral Eggy",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "flower-power-duckling",
+    "nameEn": "Flower Power Duckling",
+    "nameEs": "Flower Power Duckling",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "frog",
+    "nameEn": "Frog",
+    "nameEs": "Frog",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "frostbite-cub",
+    "nameEn": "Frostbite Cub",
+    "nameEs": "Frostbite Cub",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "frozen-penguin",
+    "nameEn": "Frozen Penguin",
+    "nameEs": "Frozen Penguin",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "gaelic-fae",
+    "nameEn": "Gaelic Fae",
+    "nameEs": "Gaelic Fae",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "german-shepherd",
+    "nameEn": "German Shepherd",
+    "nameEs": "German Shepherd",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "ghost-bunny",
+    "nameEn": "Ghost Bunny",
+    "nameEs": "Ghost Bunny",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "ghost-chick",
+    "nameEn": "Ghost Chick",
+    "nameEs": "Ghost Chick",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "ghostly-cat",
+    "nameEn": "Ghostly Cat",
+    "nameEs": "Ghostly Cat",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "giant-black-scarab",
+    "nameEn": "Giant Black Scarab",
+    "nameEs": "Giant Black Scarab",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "giant-blue-scarab",
+    "nameEn": "Giant Blue Scarab",
+    "nameEs": "Giant Blue Scarab",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "gingerbread-hare",
+    "nameEn": "Gingerbread Hare",
+    "nameEs": "Gingerbread Hare",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "gingerbread-mouse",
+    "nameEn": "Gingerbread Mouse",
+    "nameEs": "Gingerbread Mouse",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "gingerbread-reindeer",
+    "nameEn": "Gingerbread Reindeer",
+    "nameEs": "Gingerbread Reindeer",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "glacier-moth",
+    "nameEn": "Glacier Moth",
+    "nameEs": "Glacier Moth",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "goat",
+    "nameEn": "Goat",
+    "nameEs": "Goat",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "golden-jaguar",
+    "nameEn": "Golden Jaguar",
+    "nameEs": "Golden Jaguar",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "grave-owl",
+    "nameEn": "Grave Owl",
+    "nameEs": "Grave Owl",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "green-amazon",
+    "nameEn": "Green Amazon",
+    "nameEs": "Green Amazon",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "groundhog",
+    "nameEn": "Groundhog",
+    "nameEs": "Groundhog",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "gumball-caterpillar",
+    "nameEn": "Gumball Caterpillar",
+    "nameEs": "Gumball Caterpillar",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "halloween-white-skeleton-dog",
+    "nameEn": "Halloween White Skeleton Dog",
+    "nameEs": "Halloween White Skeleton Dog",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "happy-clam",
+    "nameEn": "Happy Clam",
+    "nameEs": "Happy Clam",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "headless-horse",
+    "nameEn": "Headless Horse",
+    "nameEs": "Headless Horse",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "hedgehog",
+    "nameEn": "Hedgehog",
+    "nameEs": "Hedgehog",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "highland-cow",
+    "nameEn": "Highland Cow",
+    "nameEs": "Highland Cow",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "honey-badger",
+    "nameEn": "Honey Badger",
+    "nameEs": "Honey Badger",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "horse",
+    "nameEn": "Horse",
+    "nameEs": "Horse",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "hummingbird",
+    "nameEn": "Hummingbird",
+    "nameEs": "Hummingbird",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "hydra",
+    "nameEn": "Hydra",
+    "nameEs": "Hydra",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "ice-cream-hermit-crab",
+    "nameEn": "Ice Cream Hermit Crab",
+    "nameEs": "Ice Cream Hermit Crab",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "ice-wolf",
+    "nameEn": "Ice Wolf",
+    "nameEs": "Ice Wolf",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "icy-porcupine",
+    "nameEn": "Icy Porcupine",
+    "nameEs": "Icy Porcupine",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "indian-flying-fox",
+    "nameEn": "Indian Flying Fox",
+    "nameEs": "Indian Flying Fox",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "inmate-capuchin-monkey-pet",
+    "nameEn": "Inmate Capuchin Monkey (Pet)",
+    "nameEs": "Inmate Capuchin Monkey (Pet)",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "irish-water-spaniel",
+    "nameEn": "Irish Water Spaniel",
+    "nameEs": "Irish Water Spaniel",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "jellyfish",
+    "nameEn": "Jellyfish",
+    "nameEs": "Jellyfish",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "kage-crow",
+    "nameEn": "Kage Crow",
+    "nameEs": "Kage Crow",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "kelp-hunter",
+    "nameEn": "Kelp Hunter",
+    "nameEs": "Kelp Hunter",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "king-penguin",
+    "nameEn": "King Penguin",
+    "nameEs": "King Penguin",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "koala",
+    "nameEn": "Koala",
+    "nameEs": "Koala",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "komodo-dragon",
+    "nameEn": "Komodo Dragon",
+    "nameEs": "Komodo Dragon",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "kookaburra",
+    "nameEn": "Kookaburra",
+    "nameEs": "Kookaburra",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "ladybug",
+    "nameEn": "Ladybug",
+    "nameEs": "Ladybug",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "lamb",
+    "nameEn": "Lamb",
+    "nameEs": "Lamb",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "lammergeier",
+    "nameEn": "Lammergeier",
+    "nameEs": "Lammergeier",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "lion",
+    "nameEn": "Lion",
+    "nameEs": "Lion",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "lion-cub",
+    "nameEn": "Lion Cub",
+    "nameEs": "Lion Cub",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "lionfish",
+    "nameEn": "Lionfish",
+    "nameEs": "Lionfish",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "little-lamb",
+    "nameEn": "Little Lamb",
+    "nameEs": "Little Lamb",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "llama",
+    "nameEn": "Llama",
+    "nameEs": "Llama",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "lunar-ox",
+    "nameEn": "Lunar Ox",
+    "nameEs": "Lunar Ox",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "lunar-white-tiger",
+    "nameEn": "Lunar White Tiger",
+    "nameEs": "Lunar White Tiger",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "magma-moose",
+    "nameEn": "Magma Moose",
+    "nameEs": "Magma Moose",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "magma-snail",
+    "nameEn": "Magma Snail",
+    "nameEs": "Magma Snail",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "maine-coon",
+    "nameEn": "Maine Coon",
+    "nameEs": "Maine Coon",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "manta-ray",
+    "nameEn": "Manta Ray",
+    "nameEs": "Manta Ray",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "many-mackerel",
+    "nameEn": "Many Mackerel",
+    "nameEs": "Many Mackerel",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "merry-mistletroll",
+    "nameEn": "Merry Mistletroll",
+    "nameEs": "Merry Mistletroll",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "mini-pig",
+    "nameEn": "Mini Pig",
+    "nameEs": "Mini Pig",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "mini-schnauzer",
+    "nameEn": "Mini Schnauzer",
+    "nameEs": "Mini Schnauzer",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "mirai-moth",
+    "nameEn": "Mirai Moth",
+    "nameEs": "Mirai Moth",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "momma-moose",
+    "nameEn": "Momma Moose",
+    "nameEs": "Momma Moose",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "mr-whiskerpips",
+    "nameEn": "Mr. Whiskerpips",
+    "nameEs": "Mr. Whiskerpips",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "mrs-whiskerpips",
+    "nameEn": "Mrs. Whiskerpips",
+    "nameEs": "Mrs. Whiskerpips",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "nightmare-owl",
+    "nameEn": "Nightmare Owl",
+    "nameEs": "Nightmare Owl",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "oakee-knight",
+    "nameEn": "Oakee Knight",
+    "nameEs": "Oakee Knight",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "officer-gibbon",
+    "nameEn": "Officer Gibbon",
+    "nameEs": "Officer Gibbon",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "onza",
+    "nameEn": "Onza",
+    "nameEs": "Onza",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "orange-butterfly",
+    "nameEn": "Orange Butterfly",
+    "nameEs": "Orange Butterfly",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "orca",
+    "nameEn": "Orca",
+    "nameEs": "Orca",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "ornate-horned-frog",
+    "nameEn": "Ornate Horned Frog",
+    "nameEs": "Ornate Horned Frog",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "panda",
+    "nameEn": "Panda",
+    "nameEs": "Panda",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "pangolin",
+    "nameEn": "Pangolin",
+    "nameEs": "Pangolin",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "partridge",
+    "nameEn": "Partridge",
+    "nameEs": "Partridge",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "pelican",
+    "nameEn": "Pelican",
+    "nameEs": "Pelican",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "penguin",
+    "nameEn": "Penguin",
+    "nameEs": "Penguin",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "peppermint-penguin",
+    "nameEn": "Peppermint Penguin",
+    "nameEs": "Peppermint Penguin",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "peregrine-falcon",
+    "nameEn": "Peregrine Falcon",
+    "nameEs": "Peregrine Falcon",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "persian-cat",
+    "nameEn": "Persian Cat",
+    "nameEs": "Persian Cat",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "pine-marten",
+    "nameEn": "Pine Marten",
+    "nameEs": "Pine Marten",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "pink-betta-fish",
+    "nameEn": "Pink Betta Fish",
+    "nameEs": "Pink Betta Fish",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "platypus",
+    "nameEn": "Platypus",
+    "nameEs": "Platypus",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "pomeranian",
+    "nameEn": "Pomeranian",
+    "nameEs": "Pomeranian",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "preppy-capuchin-monkey-pet",
+    "nameEn": "Preppy Capuchin Monkey (Pet)",
+    "nameEs": "Preppy Capuchin Monkey (Pet)",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "pretty-pony",
+    "nameEn": "Pretty Pony",
+    "nameEs": "Pretty Pony",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "puffer-fish",
+    "nameEn": "Puffer Fish",
+    "nameEs": "Puffer Fish",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "puffin",
+    "nameEn": "Puffin",
+    "nameEs": "Puffin",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "pumpkin-friend",
+    "nameEn": "Pumpkin Friend",
+    "nameEs": "Pumpkin Friend",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "pupcake",
+    "nameEn": "Pupcake",
+    "nameEs": "Pupcake",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "puptune",
+    "nameEn": "Puptune",
+    "nameEs": "Puptune",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "purple-butterfly",
+    "nameEn": "Purple Butterfly",
+    "nameEs": "Purple Butterfly",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "rainbow-trout",
+    "nameEn": "Rainbow Trout",
+    "nameEs": "Rainbow Trout",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "ram",
+    "nameEn": "Ram",
+    "nameEs": "Ram",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "red-crowned-crane",
+    "nameEn": "Red Crowned Crane",
+    "nameEs": "Red Crowned Crane",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "red-panda",
+    "nameEn": "Red Panda",
+    "nameEs": "Red Panda",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "red-sand-dollar",
+    "nameEn": "Red Sand Dollar",
+    "nameEs": "Red Sand Dollar",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "red-squirrel",
+    "nameEn": "Red Squirrel",
+    "nameEs": "Red Squirrel",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "ribbon-seal",
+    "nameEn": "Ribbon Seal",
+    "nameEs": "Ribbon Seal",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "rice-cake-rabbit",
+    "nameEn": "Rice Cake Rabbit",
+    "nameEs": "Rice Cake Rabbit",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "ringmaster-gibbon",
+    "nameEn": "Ringmaster Gibbon",
+    "nameEs": "Ringmaster Gibbon",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "roadrunner",
+    "nameEn": "Roadrunner",
+    "nameEs": "Roadrunner",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "rooster",
+    "nameEn": "Rooster",
+    "nameEs": "Rooster",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "royal-corgi",
+    "nameEn": "Royal Corgi",
+    "nameEs": "Royal Corgi",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "smores-raccoon",
+    "nameEn": "S'mores Raccoon",
+    "nameEs": "S'mores Raccoon",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "sabertooth",
+    "nameEn": "Sabertooth",
+    "nameEs": "Sabertooth",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "salamander",
+    "nameEn": "Salamander",
+    "nameEs": "Salamander",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "scarecrow-cat",
+    "nameEn": "Scarecrow Cat",
+    "nameEs": "Scarecrow Cat",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "scarlet-butterfly",
+    "nameEn": "Scarlet Butterfly",
+    "nameEs": "Scarlet Butterfly",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "sea-slug",
+    "nameEn": "Sea Slug",
+    "nameEs": "Sea Slug",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "seabed-creeper",
+    "nameEn": "Seabed Creeper",
+    "nameEs": "Seabed Creeper",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "seafoam-butterfly",
+    "nameEn": "Seafoam Butterfly",
+    "nameEs": "Seafoam Butterfly",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "seagull",
+    "nameEn": "Seagull",
+    "nameEs": "Seagull",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "shadow-dragon-ducky",
+    "nameEn": "Shadow Dragon Ducky",
+    "nameEs": "Shadow Dragon Ducky",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "sheeeeep",
+    "nameEn": "Sheeeeep",
+    "nameEs": "Sheeeeep",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "shetland-pony-white",
+    "nameEn": "Shetland Pony White",
+    "nameEs": "Shetland Pony White",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "shiba-inu",
+    "nameEn": "Shiba Inu",
+    "nameEs": "Shiba Inu",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "siamese-cat",
+    "nameEn": "Siamese Cat",
+    "nameEs": "Siamese Cat",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "skelebat",
+    "nameEn": "Skelebat",
+    "nameEs": "Skelebat",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "skunk",
+    "nameEn": "Skunk",
+    "nameEs": "Skunk",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "slime",
+    "nameEn": "Slime",
+    "nameEs": "Slime",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "sloth",
+    "nameEn": "Sloth",
+    "nameEs": "Sloth",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "snow-monkey",
+    "nameEn": "Snow Monkey",
+    "nameEs": "Snow Monkey",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "snowball-pet",
+    "nameEn": "Snowball Pet",
+    "nameEs": "Snowball Pet",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "snowball-pug",
+    "nameEn": "Snowball Pug",
+    "nameEs": "Snowball Pug",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "snowy-mammoth",
+    "nameEn": "Snowy Mammoth",
+    "nameEs": "Snowy Mammoth",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "space-whale",
+    "nameEn": "Space Whale",
+    "nameEs": "Space Whale",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "spider-crab",
+    "nameEn": "Spider Crab",
+    "nameEs": "Spider Crab",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "sprout-snail",
+    "nameEn": "Sprout Snail",
+    "nameEs": "Sprout Snail",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "st-bernard",
+    "nameEn": "St Bernard",
+    "nameEs": "St Bernard",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "starmite",
+    "nameEn": "Starmite",
+    "nameEs": "Starmite",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "stitches",
+    "nameEn": "Stitches",
+    "nameEs": "Stitches",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "storm-condor-pet",
+    "nameEn": "Storm Condor (Pet)",
+    "nameEs": "Storm Condor (Pet)",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "stygian-owl",
+    "nameEn": "Stygian Owl",
+    "nameEs": "Stygian Owl",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "swordfish",
+    "nameEn": "Swordfish",
+    "nameEs": "Swordfish",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "toasty-red-panda",
+    "nameEn": "Toasty Red Panda",
+    "nameEs": "Toasty Red Panda",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "toxic-kaijunior",
+    "nameEn": "Toxic Kaijunior",
+    "nameEs": "Toxic Kaijunior",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "toy-monkey-pet",
+    "nameEn": "Toy Monkey (Pet)",
+    "nameEs": "Toy Monkey (Pet)",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "trapdoor-snail",
+    "nameEn": "Trapdoor Snail",
+    "nameEs": "Trapdoor Snail",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "tri-horned-treehopper",
+    "nameEn": "Tri-horned Treehopper",
+    "nameEs": "Tri-horned Treehopper",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "turkey",
+    "nameEn": "Turkey",
+    "nameEs": "Turkey",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "unicorn-ducky",
+    "nameEn": "Unicorn Ducky",
+    "nameEs": "Unicorn Ducky",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "vermilion-butterfly",
+    "nameEn": "Vermilion Butterfly",
+    "nameEs": "Vermilion Butterfly",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "vulture",
+    "nameEn": "Vulture",
+    "nameEs": "Vulture",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "waffle-wyrm",
+    "nameEn": "Waffle Wyrm",
+    "nameEs": "Waffle Wyrm",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "water-moon-bear",
+    "nameEn": "Water Moon Bear",
+    "nameEs": "Water Moon Bear",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "water-rabbit",
+    "nameEn": "Water Rabbit",
+    "nameEs": "Water Rabbit",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "white-choccybunny",
+    "nameEn": "White Choccybunny",
+    "nameEs": "White Choccybunny",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "white-sand-dollar",
+    "nameEn": "White Sand Dollar",
+    "nameEs": "White Sand Dollar",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "wildfire-hawk",
+    "nameEn": "Wildfire Hawk",
+    "nameEs": "Wildfire Hawk",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "winter-doe",
+    "nameEn": "Winter Doe",
+    "nameEs": "Winter Doe",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "wood-pigeon",
+    "nameEn": "Wood Pigeon",
+    "nameEs": "Wood Pigeon",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "woolly-rhino",
+    "nameEn": "Woolly Rhino",
+    "nameEs": "Woolly Rhino",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "wyvern",
+    "nameEn": "Wyvern",
+    "nameEs": "Wyvern",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "yeti",
+    "nameEn": "Yeti",
+    "nameEs": "Yeti",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "zombie-buffalo",
+    "nameEn": "Zombie Buffalo",
+    "nameEs": "Zombie Buffalo",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "zombie-wolf",
+    "nameEn": "Zombie Wolf",
+    "nameEs": "Zombie Wolf",
+    "rarity": "Ultra-Rare"
+  },
+  {
+    "id": "abyssinian-cat",
+    "nameEn": "Abyssinian Cat",
+    "nameEs": "Abyssinian Cat",
+    "rarity": "Rare"
+  },
+  {
+    "id": "amber-butterfly",
+    "nameEn": "Amber Butterfly",
+    "nameEs": "Amber Butterfly",
+    "rarity": "Rare"
+  },
+  {
+    "id": "angus-cow",
+    "nameEn": "Angus Cow",
+    "nameEs": "Angus Cow",
+    "rarity": "Rare"
+  },
+  {
+    "id": "ankylosaurus",
+    "nameEn": "Ankylosaurus",
+    "nameEs": "Ankylosaurus",
+    "rarity": "Rare"
+  },
+  {
+    "id": "australian-kelpie",
+    "nameEn": "Australian Kelpie",
+    "nameEs": "Australian Kelpie",
+    "rarity": "Rare"
+  },
+  {
+    "id": "basilisk",
+    "nameEn": "Basilisk",
+    "nameEs": "Basilisk",
+    "rarity": "Rare"
+  },
+  {
+    "id": "beaver",
+    "nameEn": "Beaver",
+    "nameEs": "Beaver",
+    "rarity": "Rare"
+  },
+  {
+    "id": "bird-of-paradise",
+    "nameEn": "Bird of Paradise",
+    "nameEs": "Bird of Paradise",
+    "rarity": "Rare"
+  },
+  {
+    "id": "bison",
+    "nameEn": "Bison",
+    "nameEs": "Bison",
+    "rarity": "Rare"
+  },
+  {
+    "id": "black-moon-bear",
+    "nameEn": "Black Moon Bear",
+    "nameEs": "Black Moon Bear",
+    "rarity": "Rare"
+  },
+  {
+    "id": "black-rhino",
+    "nameEn": "Black Rhino",
+    "nameEs": "Black Rhino",
+    "rarity": "Rare"
+  },
+  {
+    "id": "bloodhound",
+    "nameEn": "Bloodhound",
+    "nameEs": "Bloodhound",
+    "rarity": "Rare"
+  },
+  {
+    "id": "blossom-snake",
+    "nameEn": "Blossom Snake",
+    "nameEs": "Blossom Snake",
+    "rarity": "Rare"
+  },
+  {
+    "id": "blue-jay",
+    "nameEn": "Blue Jay",
+    "nameEs": "Blue Jay",
+    "rarity": "Rare"
+  },
+  {
+    "id": "boohoo-pet",
+    "nameEn": "Boohoo (Pet)",
+    "nameEs": "Boohoo (Pet)",
+    "rarity": "Rare"
+  },
+  {
+    "id": "border-collie",
+    "nameEn": "Border Collie",
+    "nameEs": "Border Collie",
+    "rarity": "Rare"
+  },
+  {
+    "id": "brown-bear",
+    "nameEn": "Brown Bear",
+    "nameEs": "Brown Bear",
+    "rarity": "Rare"
+  },
+  {
+    "id": "bunny",
+    "nameEn": "Bunny",
+    "nameEs": "Bunny",
+    "rarity": "Rare"
+  },
+  {
+    "id": "capuchin-monkey",
+    "nameEn": "Capuchin Monkey",
+    "nameEs": "Capuchin Monkey",
+    "rarity": "Rare"
+  },
+  {
+    "id": "cassowary",
+    "nameEn": "Cassowary",
+    "nameEs": "Cassowary",
+    "rarity": "Rare"
+  },
+  {
+    "id": "castle-hermit-crab",
+    "nameEn": "Castle Hermit Crab",
+    "nameEs": "Castle Hermit Crab",
+    "rarity": "Rare"
+  },
+  {
+    "id": "cattuccino",
+    "nameEn": "Cattuccino",
+    "nameEs": "Cattuccino",
+    "rarity": "Rare"
+  },
+  {
+    "id": "chanekeh",
+    "nameEn": "Chanekeh",
+    "nameEs": "Chanekeh",
+    "rarity": "Rare"
+  },
+  {
+    "id": "cherub-chipmunk",
+    "nameEn": "Cherub Chipmunk",
+    "nameEs": "Cherub Chipmunk",
+    "rarity": "Rare"
+  },
+  {
+    "id": "chestnut-glyptodon",
+    "nameEn": "Chestnut Glyptodon",
+    "nameEs": "Chestnut Glyptodon",
+    "rarity": "Rare"
+  },
+  {
+    "id": "chipmunk",
+    "nameEn": "Chipmunk",
+    "nameEs": "Chipmunk",
+    "rarity": "Rare"
+  },
+  {
+    "id": "clover-cow",
+    "nameEn": "Clover Cow",
+    "nameEs": "Clover Cow",
+    "rarity": "Rare"
+  },
+  {
+    "id": "clumpty",
+    "nameEn": "Clumpty",
+    "nameEs": "Clumpty",
+    "rarity": "Rare"
+  },
+  {
+    "id": "cow",
+    "nameEn": "Cow",
+    "nameEs": "Cow",
+    "rarity": "Rare"
+  },
+  {
+    "id": "cow-calf",
+    "nameEn": "Cow Calf",
+    "nameEs": "Cow Calf",
+    "rarity": "Rare"
+  },
+  {
+    "id": "dilophosaurus",
+    "nameEn": "Dilophosaurus",
+    "nameEs": "Dilophosaurus",
+    "rarity": "Rare"
+  },
+  {
+    "id": "dj-snooze",
+    "nameEn": "DJ Snooze",
+    "nameEs": "DJ Snooze",
+    "rarity": "Rare"
+  },
+  {
+    "id": "dotted-eggy",
+    "nameEn": "Dotted Eggy",
+    "nameEs": "Dotted Eggy",
+    "rarity": "Rare"
+  },
+  {
+    "id": "eggnog-hare",
+    "nameEn": "Eggnog Hare",
+    "nameEs": "Eggnog Hare",
+    "rarity": "Rare"
+  },
+  {
+    "id": "elephant",
+    "nameEn": "Elephant",
+    "nameEs": "Elephant",
+    "rarity": "Rare"
+  },
+  {
+    "id": "emperor-shrimp",
+    "nameEn": "Emperor Shrimp",
+    "nameEs": "Emperor Shrimp",
+    "rarity": "Rare"
+  },
+  {
+    "id": "emu",
+    "nameEn": "Emu",
+    "nameEs": "Emu",
+    "rarity": "Rare"
+  },
+  {
+    "id": "english-sheepdog",
+    "nameEn": "English Sheepdog",
+    "nameEs": "English Sheepdog",
+    "rarity": "Rare"
+  },
+  {
+    "id": "evil-rock",
+    "nameEn": "Evil Rock",
+    "nameEs": "Evil Rock",
+    "rarity": "Rare"
+  },
+  {
+    "id": "feesh",
+    "nameEn": "Feesh",
+    "nameEs": "Feesh",
+    "rarity": "Rare"
+  },
+  {
+    "id": "flaming-zebra",
+    "nameEn": "Flaming Zebra",
+    "nameEs": "Flaming Zebra",
+    "rarity": "Rare"
+  },
+  {
+    "id": "french-bulldog",
+    "nameEn": "French Bulldog",
+    "nameEs": "French Bulldog",
+    "rarity": "Rare"
+  },
+  {
+    "id": "gecko",
+    "nameEn": "Gecko",
+    "nameEs": "Gecko",
+    "rarity": "Rare"
+  },
+  {
+    "id": "general-sheepdog",
+    "nameEn": "General Sheepdog",
+    "nameEs": "General Sheepdog",
+    "rarity": "Rare"
+  },
+  {
+    "id": "ghost-dog",
+    "nameEn": "Ghost Dog",
+    "nameEs": "Ghost Dog",
+    "rarity": "Rare"
+  },
+  {
+    "id": "ghost-wolf",
+    "nameEn": "Ghost Wolf",
+    "nameEs": "Ghost Wolf",
+    "rarity": "Rare"
+  },
+  {
+    "id": "giant-anteater",
+    "nameEn": "Giant Anteater",
+    "nameEs": "Giant Anteater",
+    "rarity": "Rare"
+  },
+  {
+    "id": "gibbon",
+    "nameEn": "Gibbon",
+    "nameEs": "Gibbon",
+    "rarity": "Rare"
+  },
+  {
+    "id": "glyptodon-ducky",
+    "nameEn": "Glyptodon Ducky",
+    "nameEs": "Glyptodon Ducky",
+    "rarity": "Rare"
+  },
+  {
+    "id": "goldfish",
+    "nameEn": "Goldfish",
+    "nameEs": "Goldfish",
+    "rarity": "Rare"
+  },
+  {
+    "id": "goose",
+    "nameEn": "Goose",
+    "nameEs": "Goose",
+    "rarity": "Rare"
+  },
+  {
+    "id": "gorilla",
+    "nameEn": "Gorilla",
+    "nameEs": "Gorilla",
+    "rarity": "Rare"
+  },
+  {
+    "id": "granny-wolf",
+    "nameEn": "Granny Wolf",
+    "nameEs": "Granny Wolf",
+    "rarity": "Rare"
+  },
+  {
+    "id": "great-pyrenees",
+    "nameEn": "Great Pyrenees",
+    "nameEs": "Great Pyrenees",
+    "rarity": "Rare"
+  },
+  {
+    "id": "gummy-guana",
+    "nameEn": "Gummy Guana",
+    "nameEs": "Gummy Guana",
+    "rarity": "Rare"
+  },
+  {
+    "id": "halloween-evil-dachshund",
+    "nameEn": "Halloween Evil Dachshund",
+    "nameEs": "Halloween Evil Dachshund",
+    "rarity": "Rare"
+  },
+  {
+    "id": "halloween-white-mummy-cat",
+    "nameEn": "Halloween White Mummy Cat",
+    "nameEs": "Halloween White Mummy Cat",
+    "rarity": "Rare"
+  },
+  {
+    "id": "happy-duckling",
+    "nameEn": "Happy Duckling",
+    "nameEs": "Happy Duckling",
+    "rarity": "Rare"
+  },
+  {
+    "id": "hare",
+    "nameEn": "Hare",
+    "nameEs": "Hare",
+    "rarity": "Rare"
+  },
+  {
+    "id": "hippo",
+    "nameEn": "Hippo",
+    "nameEs": "Hippo",
+    "rarity": "Rare"
+  },
+  {
+    "id": "husky",
+    "nameEn": "Husky",
+    "nameEs": "Husky",
+    "rarity": "Rare"
+  },
+  {
+    "id": "hyena",
+    "nameEn": "Hyena",
+    "nameEs": "Hyena",
+    "rarity": "Rare"
+  },
+  {
+    "id": "ibex",
+    "nameEn": "Ibex",
+    "nameEs": "Ibex",
+    "rarity": "Rare"
+  },
+  {
+    "id": "ibis",
+    "nameEn": "Ibis",
+    "nameEs": "Ibis",
+    "rarity": "Rare"
+  },
+  {
+    "id": "ice-cube",
+    "nameEn": "Ice Cube",
+    "nameEs": "Ice Cube",
+    "rarity": "Rare"
+  },
+  {
+    "id": "indian-leopard",
+    "nameEn": "Indian Leopard",
+    "nameEs": "Indian Leopard",
+    "rarity": "Rare"
+  },
+  {
+    "id": "irish-elk",
+    "nameEn": "Irish Elk",
+    "nameEs": "Irish Elk",
+    "rarity": "Rare"
+  },
+  {
+    "id": "jumpscare",
+    "nameEn": "Jumpscare",
+    "nameEs": "Jumpscare",
+    "rarity": "Rare"
+  },
+  {
+    "id": "kappakid",
+    "nameEn": "Kappakid",
+    "nameEs": "Kappakid",
+    "rarity": "Rare"
+  },
+  {
+    "id": "kelp-raider",
+    "nameEn": "Kelp Raider",
+    "nameEs": "Kelp Raider",
+    "rarity": "Rare"
+  },
+  {
+    "id": "kiwi",
+    "nameEn": "Kiwi",
+    "nameEs": "Kiwi",
+    "rarity": "Rare"
+  },
+  {
+    "id": "koi-carp",
+    "nameEn": "Koi Carp",
+    "nameEs": "Koi Carp",
+    "rarity": "Rare"
+  },
+  {
+    "id": "leopard-cat",
+    "nameEn": "Leopard Cat",
+    "nameEs": "Leopard Cat",
+    "rarity": "Rare"
+  },
+  {
+    "id": "leopard-shark",
+    "nameEn": "Leopard Shark",
+    "nameEs": "Leopard Shark",
+    "rarity": "Rare"
+  },
+  {
+    "id": "longhorn-cow",
+    "nameEn": "Longhorn Cow",
+    "nameEs": "Longhorn Cow",
+    "rarity": "Rare"
+  },
+  {
+    "id": "love-bird",
+    "nameEn": "Love Bird",
+    "nameEs": "Love Bird",
+    "rarity": "Rare"
+  },
+  {
+    "id": "lunar-tiger",
+    "nameEn": "Lunar Tiger",
+    "nameEs": "Lunar Tiger",
+    "rarity": "Rare"
+  },
+  {
+    "id": "lynx",
+    "nameEn": "Lynx",
+    "nameEs": "Lynx",
+    "rarity": "Rare"
+  },
+  {
+    "id": "marabou-stork",
+    "nameEn": "Marabou Stork",
+    "nameEs": "Marabou Stork",
+    "rarity": "Rare"
+  },
+  {
+    "id": "mecha-r4bbit",
+    "nameEn": "Mecha R4BBIT",
+    "nameEs": "Mecha R4BBIT",
+    "rarity": "Rare"
+  },
+  {
+    "id": "merhorse",
+    "nameEn": "Merhorse",
+    "nameEs": "Merhorse",
+    "rarity": "Rare"
+  },
+  {
+    "id": "mexican-wolf",
+    "nameEn": "Mexican Wolf",
+    "nameEs": "Mexican Wolf",
+    "rarity": "Rare"
+  },
+  {
+    "id": "milk-choccybunny",
+    "nameEn": "Milk Choccybunny",
+    "nameEs": "Milk Choccybunny",
+    "rarity": "Rare"
+  },
+  {
+    "id": "monkey",
+    "nameEn": "Monkey",
+    "nameEs": "Monkey",
+    "rarity": "Rare"
+  },
+  {
+    "id": "moon-rabbit",
+    "nameEn": "Moon Rabbit",
+    "nameEs": "Moon Rabbit",
+    "rarity": "Rare"
+  },
+  {
+    "id": "moonlight-moth",
+    "nameEn": "Moonlight Moth",
+    "nameEs": "Moonlight Moth",
+    "rarity": "Rare"
+  },
+  {
+    "id": "moonpine",
+    "nameEn": "Moonpine",
+    "nameEs": "Moonpine",
+    "rarity": "Rare"
+  },
+  {
+    "id": "mule",
+    "nameEn": "Mule",
+    "nameEs": "Mule",
+    "rarity": "Rare"
+  },
+  {
+    "id": "mummy-spider",
+    "nameEn": "Mummy Spider",
+    "nameEs": "Mummy Spider",
+    "rarity": "Rare"
+  },
+  {
+    "id": "munchkin-cat",
+    "nameEn": "Munchkin Cat",
+    "nameEs": "Munchkin Cat",
+    "rarity": "Rare"
+  },
+  {
+    "id": "musk-ox",
+    "nameEn": "Musk Ox",
+    "nameEs": "Musk Ox",
+    "rarity": "Rare"
+  },
+  {
+    "id": "narwhal",
+    "nameEn": "Narwhal",
+    "nameEs": "Narwhal",
+    "rarity": "Rare"
+  },
+  {
+    "id": "nebula-snake",
+    "nameEn": "Nebula Snake",
+    "nameEs": "Nebula Snake",
+    "rarity": "Rare"
+  },
+  {
+    "id": "nurse-shark",
+    "nameEn": "Nurse Shark",
+    "nameEs": "Nurse Shark",
+    "rarity": "Rare"
+  },
+  {
+    "id": "nutcracker-squirrel",
+    "nameEn": "Nutcracker Squirrel",
+    "nameEs": "Nutcracker Squirrel",
+    "rarity": "Rare"
+  },
+  {
+    "id": "ocelot",
+    "nameEn": "Ocelot",
+    "nameEs": "Ocelot",
+    "rarity": "Rare"
+  },
+  {
+    "id": "orange-betta-fish",
+    "nameEn": "Orange Betta Fish",
+    "nameEs": "Orange Betta Fish",
+    "rarity": "Rare"
+  },
+  {
+    "id": "orangutan",
+    "nameEn": "Orangutan",
+    "nameEs": "Orangutan",
+    "rarity": "Rare"
+  },
+  {
+    "id": "oryx",
+    "nameEn": "Oryx",
+    "nameEs": "Oryx",
+    "rarity": "Rare"
+  },
+  {
+    "id": "ostrich",
+    "nameEn": "Ostrich",
+    "nameEs": "Ostrich",
+    "rarity": "Rare"
+  },
+  {
+    "id": "ox",
+    "nameEn": "Ox",
+    "nameEs": "Ox",
+    "rarity": "Rare"
+  },
+  {
+    "id": "parakeet",
+    "nameEn": "Parakeet",
+    "nameEs": "Parakeet",
+    "rarity": "Rare"
+  },
+  {
+    "id": "pig",
+    "nameEn": "Pig",
+    "nameEs": "Pig",
+    "rarity": "Rare"
+  },
+  {
+    "id": "pilot-gull",
+    "nameEn": "Pilot Gull",
+    "nameEs": "Pilot Gull",
+    "rarity": "Rare"
+  },
+  {
+    "id": "poison-dart-frog",
+    "nameEn": "Poison Dart Frog",
+    "nameEs": "Poison Dart Frog",
+    "rarity": "Rare"
+  },
+  {
+    "id": "polar-bear",
+    "nameEn": "Polar Bear",
+    "nameEs": "Polar Bear",
+    "rarity": "Rare"
+  },
+  {
+    "id": "prism-snake",
+    "nameEn": "Prism Snake",
+    "nameEs": "Prism Snake",
+    "rarity": "Rare"
+  },
+  {
+    "id": "pterodactyl",
+    "nameEn": "Pterodactyl",
+    "nameEs": "Pterodactyl",
+    "rarity": "Rare"
+  },
+  {
+    "id": "pudding-cat",
+    "nameEn": "Pudding Cat",
+    "nameEs": "Pudding Cat",
+    "rarity": "Rare"
+  },
+  {
+    "id": "punk-pony",
+    "nameEn": "Punk Pony",
+    "nameEs": "Punk Pony",
+    "rarity": "Rare"
+  },
+  {
+    "id": "ranger-beaver-pet",
+    "nameEn": "Ranger Beaver (Pet)",
+    "nameEs": "Ranger Beaver (Pet)",
+    "rarity": "Rare"
+  },
+  {
+    "id": "rat",
+    "nameEn": "Rat",
+    "nameEs": "Rat",
+    "rarity": "Rare"
+  },
+  {
+    "id": "red-fox",
+    "nameEn": "Red Fox",
+    "nameEs": "Red Fox",
+    "rarity": "Rare"
+  },
+  {
+    "id": "reindeer",
+    "nameEn": "Reindeer",
+    "nameEs": "Reindeer",
+    "rarity": "Rare"
+  },
+  {
+    "id": "rhino",
+    "nameEn": "Rhino",
+    "nameEs": "Rhino",
+    "rarity": "Rare"
+  },
+  {
+    "id": "ring-tailed-lemur",
+    "nameEn": "Ring-tailed Lemur",
+    "nameEs": "Ring-tailed Lemur",
+    "rarity": "Rare"
+  },
+  {
+    "id": "river-otter",
+    "nameEn": "River Otter",
+    "nameEs": "River Otter",
+    "rarity": "Rare"
+  },
+  {
+    "id": "ruddy-duck",
+    "nameEn": "Ruddy Duck",
+    "nameEs": "Ruddy Duck",
+    "rarity": "Rare"
+  },
+  {
+    "id": "samoyed",
+    "nameEn": "Samoyed",
+    "nameEs": "Samoyed",
+    "rarity": "Rare"
+  },
+  {
+    "id": "sasquatch",
+    "nameEn": "Sasquatch",
+    "nameEs": "Sasquatch",
+    "rarity": "Rare"
+  },
+  {
+    "id": "scarecrow-horse",
+    "nameEn": "Scarecrow Horse",
+    "nameEs": "Scarecrow Horse",
+    "rarity": "Rare"
+  },
+  {
+    "id": "sea-angel",
+    "nameEn": "Sea Angel",
+    "nameEs": "Sea Angel",
+    "rarity": "Rare"
+  },
+  {
+    "id": "seahorse",
+    "nameEn": "Seahorse",
+    "nameEs": "Seahorse",
+    "rarity": "Rare"
+  },
+  {
+    "id": "shetland-pony-dark-brown",
+    "nameEn": "Shetland Pony Dark Brown",
+    "nameEs": "Shetland Pony Dark Brown",
+    "rarity": "Rare"
+  },
+  {
+    "id": "shiver-wolf",
+    "nameEn": "Shiver Wolf",
+    "nameEs": "Shiver Wolf",
+    "rarity": "Rare"
+  },
+  {
+    "id": "shrew",
+    "nameEn": "Shrew",
+    "nameEs": "Shrew",
+    "rarity": "Rare"
+  },
+  {
+    "id": "singularity-beetle",
+    "nameEn": "Singularity Beetle",
+    "nameEs": "Singularity Beetle",
+    "rarity": "Rare"
+  },
+  {
+    "id": "singularity-pisces",
+    "nameEn": "Singularity Pisces",
+    "nameEs": "Singularity Pisces",
+    "rarity": "Rare"
+  },
+  {
+    "id": "sneak-weasel",
+    "nameEn": "Sneak Weasel",
+    "nameEs": "Sneak Weasel",
+    "rarity": "Rare"
+  },
+  {
+    "id": "starhopper",
+    "nameEn": "Starhopper",
+    "nameEs": "Starhopper",
+    "rarity": "Rare"
+  },
+  {
+    "id": "steppe-lion",
+    "nameEn": "Steppe Lion",
+    "nameEs": "Steppe Lion",
+    "rarity": "Rare"
+  },
+  {
+    "id": "subzero-scorpion",
+    "nameEn": "Subzero Scorpion",
+    "nameEs": "Subzero Scorpion",
+    "rarity": "Rare"
+  },
+  {
+    "id": "summer-walrus",
+    "nameEn": "Summer Walrus",
+    "nameEs": "Summer Walrus",
+    "rarity": "Rare"
+  },
+  {
+    "id": "sunflower-friend",
+    "nameEn": "Sunflower Friend",
+    "nameEs": "Sunflower Friend",
+    "rarity": "Rare"
+  },
+  {
+    "id": "swan",
+    "nameEn": "Swan",
+    "nameEs": "Swan",
+    "rarity": "Rare"
+  },
+  {
+    "id": "sweetheart-rat",
+    "nameEn": "Sweetheart Rat",
+    "nameEs": "Sweetheart Rat",
+    "rarity": "Rare"
+  },
+  {
+    "id": "tarantula",
+    "nameEn": "Tarantula",
+    "nameEs": "Tarantula",
+    "rarity": "Rare"
+  },
+  {
+    "id": "tarsier",
+    "nameEn": "Tarsier",
+    "nameEs": "Tarsier",
+    "rarity": "Rare"
+  },
+  {
+    "id": "tasmanian-devil",
+    "nameEn": "Tasmanian Devil",
+    "nameEs": "Tasmanian Devil",
+    "rarity": "Rare"
+  },
+  {
+    "id": "the-black-dog",
+    "nameEn": "The Black Dog",
+    "nameEs": "The Black Dog",
+    "rarity": "Rare"
+  },
+  {
+    "id": "thorny-devil",
+    "nameEn": "Thorny Devil",
+    "nameEs": "Thorny Devil",
+    "rarity": "Rare"
+  },
+  {
+    "id": "toy-poodle",
+    "nameEn": "Toy Poodle",
+    "nameEs": "Toy Poodle",
+    "rarity": "Rare"
+  },
+  {
+    "id": "tree-sasquatch",
+    "nameEn": "Tree Sasquatch",
+    "nameEs": "Tree Sasquatch",
+    "rarity": "Rare"
+  },
+  {
+    "id": "turtle-doves",
+    "nameEn": "Turtle Doves",
+    "nameEs": "Turtle Doves",
+    "rarity": "Rare"
+  },
+  {
+    "id": "undead-elk",
+    "nameEn": "Undead Elk",
+    "nameEs": "Undead Elk",
+    "rarity": "Rare"
+  },
+  {
+    "id": "violet-friend",
+    "nameEn": "Violet Friend",
+    "nameEs": "Violet Friend",
+    "rarity": "Rare"
+  },
+  {
+    "id": "water-opossum",
+    "nameEn": "Water Opossum",
+    "nameEs": "Water Opossum",
+    "rarity": "Rare"
+  },
+  {
+    "id": "weevil",
+    "nameEn": "Weevil",
+    "nameEs": "Weevil",
+    "rarity": "Rare"
+  },
+  {
+    "id": "winter-fawn",
+    "nameEn": "Winter Fawn",
+    "nameEs": "Winter Fawn",
+    "rarity": "Rare"
+  },
+  {
+    "id": "woodpecker",
+    "nameEn": "Woodpecker",
+    "nameEs": "Woodpecker",
+    "rarity": "Rare"
+  },
+  {
+    "id": "woolly-mammoth",
+    "nameEn": "Woolly Mammoth",
+    "nameEs": "Woolly Mammoth",
+    "rarity": "Rare"
+  },
+  {
+    "id": "wren",
+    "nameEn": "Wren",
+    "nameEs": "Wren",
+    "rarity": "Rare"
+  },
+  {
+    "id": "yellow-butterfly",
+    "nameEn": "Yellow Butterfly",
+    "nameEs": "Yellow Butterfly",
+    "rarity": "Rare"
+  },
+  {
+    "id": "zebra",
+    "nameEn": "Zebra",
+    "nameEs": "Zebra",
+    "rarity": "Rare"
+  },
+  {
+    "id": "zeopod",
+    "nameEn": "Zeopod",
+    "nameEs": "Zeopod",
+    "rarity": "Rare"
+  },
+  {
+    "id": "zombie-chick",
+    "nameEn": "Zombie Chick",
+    "nameEs": "Zombie Chick",
+    "rarity": "Rare"
+  },
+  {
+    "id": "2021-uplift-butterfly",
+    "nameEn": "2021 Uplift Butterfly",
+    "nameEs": "2021 Uplift Butterfly",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "2022-uplift-butterfly",
+    "nameEn": "2022 Uplift Butterfly",
+    "nameEs": "2022 Uplift Butterfly",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "2025-birthday-butterfly",
+    "nameEn": "2025 Birthday Butterfly",
+    "nameEs": "2025 Birthday Butterfly",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "2026-birthday-butterfly",
+    "nameEn": "2026 Birthday Butterfly",
+    "nameEs": "2026 Birthday Butterfly",
+    "rarity": "Uncommon"
+  },
+  {
     "id": "amami-rabbit",
     "nameEn": "Amami Rabbit",
-    "nameEs": "Conejo de Amami",
+    "nameEs": "Amami Rabbit",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "angler-fish",
+    "nameEn": "Angler Fish",
+    "nameEs": "Angler Fish",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "arctic-hare",
+    "nameEn": "Arctic Hare",
+    "nameEs": "Arctic Hare",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "arctic-tern",
+    "nameEn": "Arctic Tern",
+    "nameEs": "Arctic Tern",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "banded-palm-civet",
+    "nameEn": "Banded Palm Civet",
+    "nameEs": "Banded Palm Civet",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "bat",
+    "nameEn": "Bat",
+    "nameEs": "Bat",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "birthday-butterfly-2023",
+    "nameEn": "Birthday Butterfly 2023",
+    "nameEs": "Birthday Butterfly 2023",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "birthday-butterfly-2024",
+    "nameEn": "Birthday Butterfly 2024",
+    "nameEs": "Birthday Butterfly 2024",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "black-marlin",
+    "nameEn": "Black Marlin",
+    "nameEs": "Black Marlin",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "black-panther",
+    "nameEn": "Black Panther",
+    "nameEs": "Black Panther",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "black-tiger",
+    "nameEn": "Black Tiger",
+    "nameEs": "Black Tiger",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "blue-cat",
+    "nameEn": "Blue Cat",
+    "nameEs": "Blue Cat",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "blue-dog",
+    "nameEn": "Blue Dog",
+    "nameEs": "Blue Dog",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "bolt",
+    "nameEn": "Bolt",
+    "nameEs": "Bolt",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "borhyaena-gigantica",
+    "nameEn": "Borhyaena Gigantica",
+    "nameEs": "Borhyaena Gigantica",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "budgie-witch",
+    "nameEn": "Budgie Witch",
+    "nameEs": "Budgie Witch",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "camel",
+    "nameEn": "Camel",
+    "nameEs": "Camel",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "canadian-goose",
+    "nameEn": "Canadian Goose",
+    "nameEs": "Canadian Goose",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "capybara",
+    "nameEn": "Capybara",
+    "nameEs": "Capybara",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "caramelgeist-pet",
+    "nameEn": "Caramelgeist (Pet)",
+    "nameEs": "Caramelgeist (Pet)",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "chickatrice",
+    "nameEn": "Chickatrice",
+    "nameEs": "Chickatrice",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "chocolate-labrador",
+    "nameEn": "Chocolate Labrador",
+    "nameEs": "Chocolate Labrador",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "clubtail-dragonfly",
+    "nameEn": "Clubtail Dragonfly",
+    "nameEs": "Clubtail Dragonfly",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "cocoadile",
+    "nameEn": "Cocoadile",
+    "nameEs": "Cocoadile",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "crab",
+    "nameEn": "Crab",
+    "nameEs": "Crab",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "cute-a-cabra",
+    "nameEn": "Cute-A-Cabra",
+    "nameEs": "Cute-A-Cabra",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "dingo",
+    "nameEn": "Dingo",
+    "nameEs": "Dingo",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "dolphin",
+    "nameEn": "Dolphin",
+    "nameEs": "Dolphin",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "donkey",
+    "nameEn": "Donkey",
+    "nameEs": "Donkey",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "dracula-fish",
+    "nameEn": "Dracula Fish",
+    "nameEs": "Dracula Fish",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "drake",
+    "nameEn": "Drake",
+    "nameEs": "Drake",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "dylan",
+    "nameEn": "Dylan",
+    "nameEs": "Dylan",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "eel",
+    "nameEn": "Eel",
+    "nameEs": "Eel",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "eggnog-dog",
+    "nameEn": "Eggnog Dog",
+    "nameEs": "Eggnog Dog",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "ermine",
+    "nameEn": "Ermine",
+    "nameEs": "Ermine",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "fennec-fox",
+    "nameEn": "Fennec Fox",
+    "nameEs": "Fennec Fox",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "fossa",
+    "nameEn": "Fossa",
+    "nameEs": "Fossa",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "frogspawn",
+    "nameEn": "Frogspawn",
+    "nameEs": "Frogspawn",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "gila-monster",
+    "nameEn": "Gila Monster",
+    "nameEs": "Gila Monster",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "glyptodon",
+    "nameEn": "Glyptodon",
+    "nameEs": "Glyptodon",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "halloween-black-mummy-cat",
+    "nameEn": "Halloween Black Mummy Cat",
+    "nameEs": "Halloween Black Mummy Cat",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "halloween-blue-scorpion",
+    "nameEn": "Halloween Blue Scorpion",
+    "nameEs": "Halloween Blue Scorpion",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "hammerhead-shark",
+    "nameEn": "Hammerhead Shark",
+    "nameEs": "Hammerhead Shark",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "harp-seal",
+    "nameEn": "Harp Seal",
+    "nameEs": "Harp Seal",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "hermit-crab",
+    "nameEn": "Hermit Crab",
+    "nameEs": "Hermit Crab",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "humbug",
+    "nameEn": "Humbug",
+    "nameEs": "Humbug",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "irish-setter-pet",
+    "nameEn": "Irish Setter (Pet)",
+    "nameEs": "Irish Setter (Pet)",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "jumping-spider",
+    "nameEn": "Jumping Spider",
+    "nameEs": "Jumping Spider",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "kaijunior",
+    "nameEn": "Kaijunior",
+    "nameEs": "Kaijunior",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "kakapo",
+    "nameEn": "Kakapo",
+    "nameEs": "Kakapo",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "kelp-crewmate",
+    "nameEn": "Kelp Crewmate",
+    "nameEs": "Kelp Crewmate",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "kirin",
+    "nameEn": "Kirin",
+    "nameEs": "Kirin",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "lobster",
+    "nameEn": "Lobster",
+    "nameEs": "Lobster",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "magpie",
+    "nameEn": "Magpie",
+    "nameEs": "Magpie",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "mahi-mahi",
+    "nameEn": "Mahi Mahi",
+    "nameEs": "Mahi Mahi",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "meerkat",
+    "nameEn": "Meerkat",
+    "nameEs": "Meerkat",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "mistletroll",
+    "nameEn": "Mistletroll",
+    "nameEs": "Mistletroll",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "mole",
+    "nameEn": "Mole",
+    "nameEs": "Mole",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "oakee",
+    "nameEn": "Oakee",
+    "nameEs": "Oakee",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "old-king-coal",
+    "nameEn": "Old King Coal",
+    "nameEs": "Old King Coal",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "patchy-bear",
+    "nameEn": "Patchy Bear",
+    "nameEs": "Patchy Bear",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "pet-rock",
+    "nameEn": "Pet Rock",
+    "nameEs": "Pet Rock",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "pink-cat",
+    "nameEn": "Pink Cat",
+    "nameEs": "Pink Cat",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "pink-dog",
+    "nameEn": "Pink Dog",
+    "nameEs": "Pink Dog",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "pistachio",
+    "nameEn": "Pistachio",
+    "nameEs": "Pistachio",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "poodle",
+    "nameEn": "Poodle",
+    "nameEs": "Poodle",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "possum",
+    "nameEn": "Possum",
+    "nameEs": "Possum",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "princess-mare",
+    "nameEn": "Princess Mare",
+    "nameEs": "Princess Mare",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "quokka",
+    "nameEn": "Quokka",
+    "nameEs": "Quokka",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "raccoon",
+    "nameEn": "Raccoon",
+    "nameEs": "Raccoon",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "rattlesnake",
+    "nameEn": "Rattlesnake",
+    "nameEs": "Rattlesnake",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "red-cardinal",
+    "nameEn": "Red Cardinal",
+    "nameEs": "Red Cardinal",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "rhino-beetle",
+    "nameEn": "Rhino Beetle",
+    "nameEs": "Rhino Beetle",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "river",
+    "nameEn": "River",
+    "nameEs": "River",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "rock",
+    "nameEn": "Rock",
+    "nameEs": "Rock",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "rock-pigeon",
+    "nameEn": "Rock Pigeon",
+    "nameEs": "Rock Pigeon",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "rodeo-bull",
+    "nameEn": "Rodeo Bull",
+    "nameEs": "Rodeo Bull",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "scarecrow",
+    "nameEn": "Scarecrow",
+    "nameEs": "Scarecrow",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "sea-skeleton-panda",
+    "nameEn": "Sea Skeleton Panda",
+    "nameEs": "Sea Skeleton Panda",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "shih-tzu",
+    "nameEn": "Shih Tzu",
+    "nameEs": "Shih Tzu",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "snow-cat",
+    "nameEn": "Snow Cat",
+    "nameEs": "Snow Cat",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "snow-leopard",
+    "nameEn": "Snow Leopard",
+    "nameEs": "Snow Leopard",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "snowman",
+    "nameEn": "Snowman",
+    "nameEs": "Snowman",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "stegosaurus",
+    "nameEn": "Stegosaurus",
+    "nameEs": "Stegosaurus",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "tanuki",
+    "nameEn": "Tanuki",
+    "nameEs": "Tanuki",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "tawny-frogmouth",
+    "nameEn": "Tawny Frogmouth",
+    "nameEs": "Tawny Frogmouth",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "therapy-dog",
+    "nameEn": "Therapy Dog",
+    "nameEs": "Therapy Dog",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "tree-frog",
+    "nameEn": "Tree Frog",
+    "nameEs": "Tree Frog",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "triceratops",
+    "nameEn": "Triceratops",
+    "nameEs": "Triceratops",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "velociraptor",
+    "nameEn": "Velociraptor",
+    "nameEs": "Velociraptor",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "warthog",
+    "nameEn": "Warthog",
+    "nameEs": "Warthog",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "wild-boar",
+    "nameEn": "Wild Boar",
+    "nameEs": "Wild Boar",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "wolf",
+    "nameEn": "Wolf",
+    "nameEs": "Wolf",
+    "rarity": "Uncommon"
+  },
+  {
+    "id": "yellow-lipped-sea-krait",
+    "nameEn": "Yellow-lipped Sea Krait",
+    "nameEs": "Yellow-lipped Sea Krait",
     "rarity": "Uncommon"
   },
   {
     "id": "angelfish",
     "nameEn": "Angelfish",
-    "nameEs": "Pez ángel",
+    "nameEs": "Angelfish",
     "rarity": "Common"
   },
   {
-    "id": "angler-fish",
-    "nameEn": "Angler Fish",
-    "nameEs": "Pez rape",
-    "rarity": "Uncommon"
+    "id": "armadillo",
+    "nameEn": "Armadillo",
+    "nameEs": "Armadillo",
+    "rarity": "Common"
+  },
+  {
+    "id": "ash-zebra",
+    "nameEn": "Ash Zebra",
+    "nameEs": "Ash Zebra",
+    "rarity": "Common"
+  },
+  {
+    "id": "aye-aye",
+    "nameEn": "Aye Aye",
+    "nameEs": "Aye Aye",
+    "rarity": "Common"
+  },
+  {
+    "id": "bakeneko",
+    "nameEn": "Bakeneko",
+    "nameEs": "Bakeneko",
+    "rarity": "Common"
+  },
+  {
+    "id": "bali-starling",
+    "nameEn": "Bali Starling",
+    "nameEs": "Bali Starling",
+    "rarity": "Common"
+  },
+  {
+    "id": "bandicoot",
+    "nameEn": "Bandicoot",
+    "nameEs": "Bandicoot",
+    "rarity": "Common"
+  },
+  {
+    "id": "beluga-whale",
+    "nameEn": "Beluga Whale",
+    "nameEs": "Beluga Whale",
+    "rarity": "Common"
+  },
+  {
+    "id": "blue-butterfly",
+    "nameEn": "Blue Butterfly",
+    "nameEs": "Blue Butterfly",
+    "rarity": "Common"
+  },
+  {
+    "id": "bluebottle-fly",
+    "nameEn": "Bluebottle Fly",
+    "nameEs": "Bluebottle Fly",
+    "rarity": "Common"
+  },
+  {
+    "id": "brachiosaurus",
+    "nameEn": "Brachiosaurus",
+    "nameEs": "Brachiosaurus",
+    "rarity": "Common"
+  },
+  {
+    "id": "bullfrog",
+    "nameEn": "Bullfrog",
+    "nameEs": "Bullfrog",
+    "rarity": "Common"
+  },
+  {
+    "id": "california-condor",
+    "nameEn": "California Condor",
+    "nameEs": "California Condor",
+    "rarity": "Common"
+  },
+  {
+    "id": "chick",
+    "nameEn": "Chick",
+    "nameEs": "Chick",
+    "rarity": "Common"
+  },
+  {
+    "id": "chicken",
+    "nameEn": "Chicken",
+    "nameEs": "Chicken",
+    "rarity": "Common"
+  },
+  {
+    "id": "classic-teapot",
+    "nameEn": "Classic Teapot",
+    "nameEs": "Classic Teapot",
+    "rarity": "Common"
+  },
+  {
+    "id": "cockroach",
+    "nameEn": "Cockroach",
+    "nameEs": "Cockroach",
+    "rarity": "Common"
+  },
+  {
+    "id": "coyote",
+    "nameEn": "Coyote",
+    "nameEs": "Coyote",
+    "rarity": "Common"
+  },
+  {
+    "id": "dirty-ducky-pet",
+    "nameEn": "Dirty Ducky (Pet)",
+    "nameEs": "Dirty Ducky (Pet)",
+    "rarity": "Common"
+  },
+  {
+    "id": "dugong",
+    "nameEn": "Dugong",
+    "nameEs": "Dugong",
+    "rarity": "Common"
+  },
+  {
+    "id": "flying-fish",
+    "nameEn": "Flying Fish",
+    "nameEs": "Flying Fish",
+    "rarity": "Common"
+  },
+  {
+    "id": "forest-sprite",
+    "nameEn": "Forest Sprite",
+    "nameEs": "Forest Sprite",
+    "rarity": "Common"
+  },
+  {
+    "id": "frankenfeline",
+    "nameEn": "Frankenfeline",
+    "nameEs": "Frankenfeline",
+    "rarity": "Common"
+  },
+  {
+    "id": "galapagos-sea-lion",
+    "nameEn": "Galapagos Sea Lion",
+    "nameEs": "Galapagos Sea Lion",
+    "rarity": "Common"
+  },
+  {
+    "id": "gecko-ducky",
+    "nameEn": "Gecko Ducky",
+    "nameEs": "Gecko Ducky",
+    "rarity": "Common"
+  },
+  {
+    "id": "ghost",
+    "nameEn": "Ghost",
+    "nameEs": "Ghost",
+    "rarity": "Common"
+  },
+  {
+    "id": "ground-sloth",
+    "nameEn": "Ground Sloth",
+    "nameEs": "Ground Sloth",
+    "rarity": "Common"
+  },
+  {
+    "id": "hopbop",
+    "nameEn": "Hopbop",
+    "nameEs": "Hopbop",
+    "rarity": "Common"
+  },
+  {
+    "id": "island-tarsier",
+    "nameEn": "Island Tarsier",
+    "nameEs": "Island Tarsier",
+    "rarity": "Common"
+  },
+  {
+    "id": "jacobin-pigeon",
+    "nameEn": "Jacobin Pigeon",
+    "nameEs": "Jacobin Pigeon",
+    "rarity": "Common"
+  },
+  {
+    "id": "japanese-snow-fairy",
+    "nameEn": "Japanese Snow Fairy",
+    "nameEs": "Japanese Snow Fairy",
+    "rarity": "Common"
+  },
+  {
+    "id": "jiggly-jerboa",
+    "nameEn": "Jiggly Jerboa",
+    "nameEs": "Jiggly Jerboa",
+    "rarity": "Common"
+  },
+  {
+    "id": "kid-goat",
+    "nameEn": "Kid Goat",
+    "nameEs": "Kid Goat",
+    "rarity": "Common"
+  },
+  {
+    "id": "liger",
+    "nameEn": "Liger",
+    "nameEs": "Liger",
+    "rarity": "Common"
+  },
+  {
+    "id": "malayan-tapir",
+    "nameEn": "Malayan Tapir",
+    "nameEs": "Malayan Tapir",
+    "rarity": "Common"
+  },
+  {
+    "id": "maleo-bird",
+    "nameEn": "Maleo Bird",
+    "nameEs": "Maleo Bird",
+    "rarity": "Common"
+  },
+  {
+    "id": "mongoose",
+    "nameEn": "Mongoose",
+    "nameEs": "Mongoose",
+    "rarity": "Common"
+  },
+  {
+    "id": "mosquito",
+    "nameEn": "Mosquito",
+    "nameEs": "Mosquito",
+    "rarity": "Common"
+  },
+  {
+    "id": "ms-muffet",
+    "nameEn": "Ms. Muffet",
+    "nameEs": "Ms. Muffet",
+    "rarity": "Common"
+  },
+  {
+    "id": "pinkypillar",
+    "nameEn": "Pinkypillar",
+    "nameEs": "Pinkypillar",
+    "rarity": "Common"
+  },
+  {
+    "id": "piranha",
+    "nameEn": "Piranha",
+    "nameEs": "Piranha",
+    "rarity": "Common"
+  },
+  {
+    "id": "ratatoskr",
+    "nameEn": "Ratatoskr",
+    "nameEs": "Ratatoskr",
+    "rarity": "Common"
+  },
+  {
+    "id": "red-panda-ducky",
+    "nameEn": "Red Panda Ducky",
+    "nameEs": "Red Panda Ducky",
+    "rarity": "Common"
+  },
+  {
+    "id": "robin",
+    "nameEn": "Robin",
+    "nameEs": "Robin",
+    "rarity": "Common"
+  },
+  {
+    "id": "rubber-ducky",
+    "nameEn": "Rubber Ducky",
+    "nameEs": "Rubber Ducky",
+    "rarity": "Common"
+  },
+  {
+    "id": "sado-mole",
+    "nameEn": "Sado Mole",
+    "nameEs": "Sado Mole",
+    "rarity": "Common"
+  },
+  {
+    "id": "sandfish",
+    "nameEn": "Sandfish",
+    "nameEs": "Sandfish",
+    "rarity": "Common"
+  },
+  {
+    "id": "sheepdog-ducky",
+    "nameEn": "Sheepdog Ducky",
+    "nameEs": "Sheepdog Ducky",
+    "rarity": "Common"
+  },
+  {
+    "id": "show-pony",
+    "nameEn": "Show Pony",
+    "nameEs": "Show Pony",
+    "rarity": "Common"
+  },
+  {
+    "id": "stingray",
+    "nameEn": "Stingray",
+    "nameEs": "Stingray",
+    "rarity": "Common"
+  },
+  {
+    "id": "tasmanian-tiger",
+    "nameEn": "Tasmanian Tiger",
+    "nameEs": "Tasmanian Tiger",
+    "rarity": "Common"
+  },
+  {
+    "id": "tegu",
+    "nameEn": "Tegu",
+    "nameEs": "Tegu",
+    "rarity": "Common"
+  },
+  {
+    "id": "urchin",
+    "nameEn": "Urchin",
+    "nameEs": "Urchin",
+    "rarity": "Common"
+  },
+  {
+    "id": "walrus",
+    "nameEn": "Walrus",
+    "nameEs": "Walrus",
+    "rarity": "Common"
+  },
+  {
+    "id": "wolpertinger",
+    "nameEn": "Wolpertinger",
+    "nameEs": "Wolpertinger",
+    "rarity": "Common"
+  },
+  {
+    "id": "ant",
+    "nameEn": "Ant",
+    "nameEs": "Ant",
+    "rarity": "Common"
+  },
+  {
+    "id": "buffalo",
+    "nameEn": "Buffalo",
+    "nameEs": "Buffalo",
+    "rarity": "Common"
+  },
+  {
+    "id": "burtaur",
+    "nameEn": "Burtaur",
+    "nameEs": "Burtaur",
+    "rarity": "Common"
+  },
+  {
+    "id": "cat",
+    "nameEn": "Cat",
+    "nameEs": "Cat",
+    "rarity": "Common"
+  },
+  {
+    "id": "dog",
+    "nameEn": "Dog",
+    "nameEs": "Dog",
+    "rarity": "Common"
+  },
+  {
+    "id": "garden-snake",
+    "nameEn": "Garden Snake",
+    "nameEs": "Garden Snake",
+    "rarity": "Common"
+  },
+  {
+    "id": "mfr-sandwich",
+    "nameEn": "MFR Sandwich",
+    "nameEs": "MFR Sandwich",
+    "rarity": "Common"
+  },
+  {
+    "id": "mouse",
+    "nameEn": "Mouse",
+    "nameEs": "Mouse",
+    "rarity": "Common"
+  },
+  {
+    "id": "otter",
+    "nameEn": "Otter",
+    "nameEs": "Otter",
+    "rarity": "Common"
+  },
+  {
+    "id": "practice-dog",
+    "nameEn": "Practice Dog",
+    "nameEs": "Practice Dog",
+    "rarity": "Common"
+  },
+  {
+    "id": "sandwich-pet",
+    "nameEn": "Sandwich (Pet)",
+    "nameEs": "Sandwich (Pet)",
+    "rarity": "Common"
+  },
+  {
+    "id": "rabbit",
+    "nameEn": "Rabbit",
+    "nameEs": "Rabbit",
+    "rarity": "Rare"
+  },
+  {
+    "id": "snow-puma",
+    "nameEn": "Snow Puma",
+    "nameEs": "Snow Puma",
+    "rarity": "Rare"
   }
 ]
