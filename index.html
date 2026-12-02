@@ -1,174 +1,103 @@
-
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#D63387">
 <title>Pets Tracker</title>
-  <link rel="apple-touch-icon" href="982A013D-1A29-4803-AD03-C723F6758AF6.png">
+<link rel="apple-touch-icon" href="./app-icon.png">
 <style>
-:root {
-  --pink:#D63387;
-  --white:#FFFFFF;
-  --peach:#F2CC8F;
-  --yellow:#F0BE58;
-  --green:#55B879;
-  --black:#242424;
-  --red:#D90016;
-  --bg:#FFF9F5;
-}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--black);font-family:Arial,sans-serif}
-header{background:var(--pink);color:white;padding:22px 18px;border-radius:0 0 22px 22px}
-h1{font-size:24px;margin:0}
-header p{margin:7px 0 0}
-main{max-width:720px;margin:auto;padding:14px}
-.card{background:white;border-radius:16px;padding:16px;margin:13px 0;box-shadow:0 2px 9px #00000010}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.stat{padding:14px;border-radius:13px;background:var(--peach)}
-.stat:nth-child(2){background:#D9F0E1}
-.big{font-size:28px;font-weight:800}
-.muted{font-size:13px;color:#666}
-.row{display:flex;align-items:center;justify-content:space-between;gap:10px}
-.progress{height:12px;background:#eee;border-radius:20px;overflow:hidden;margin:9px 0}
-.bar{height:100%;background:var(--pink);border-radius:20px}
-.rarity{margin:13px 0}
-.rarity .progress{height:8px}
-label{display:block;font-weight:bold;font-size:13px;margin:12px 0 5px}
+:root{--pink:#D63387;--white:#fff;--peach:#F2CC8F;--yellow:#F0BE58;--green:#55B879;--black:#242424;--bg:#FFF9F5}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--black);font-family:Arial,sans-serif}
+header{background:var(--pink);color:white;padding:24px 18px 28px;border-radius:0 0 26px 26px}
+h1{font-size:27px;margin:0}header p{margin:7px 0 0}
+.hero-icon{width:112px;height:112px;object-fit:cover;border-radius:25px;margin-top:16px;box-shadow:0 3px 12px #0002}
+main{max-width:760px;margin:auto;padding:14px}.card{background:white;border-radius:18px;padding:16px;margin:13px 0;box-shadow:0 3px 14px #0000000c}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}.stat{padding:14px;border-radius:14px;background:var(--peach)}.stat:nth-child(2){background:#D9F0E1}
+.big{font-size:29px;font-weight:800}.muted{font-size:13px;color:#666}.row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.progress{height:12px;background:#eee;border-radius:20px;overflow:hidden;margin:9px 0}.bar{height:100%;background:var(--pink);border-radius:20px}
+.rarity{margin:13px 0}.rarity .progress{height:8px}label{display:block;font-weight:bold;font-size:13px;margin:10px 0 5px}
 input,select{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;background:white;font-size:16px;color:var(--black)}
-button{border:0;border-radius:10px;padding:12px;font-size:15px;font-weight:bold}
-.primary{background:var(--pink);color:white;width:100%;margin-top:15px}
-.smallgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.check{display:flex;align-items:center;gap:8px}
-.check input{width:auto}
-.pet{border:1px solid #eee;border-radius:12px;padding:12px;margin-top:10px}
-.pill{display:inline-block;padding:5px 9px;border-radius:20px;background:#FBE3EF;font-size:12px}
-.pet-actions{display:flex;gap:7px;align-items:center}
-.edit{background:var(--yellow);color:var(--black);padding:8px 11px}
-.close{
- width:43px;height:43px;padding:0;flex:none;
- background:var(--red);border:2px solid #F2A6B5;
- border-radius:12px;color:white;font-size:34px;
- font-weight:900;line-height:35px;
- display:flex;align-items:center;justify-content:center;
-}
+button{border:0;border-radius:10px;padding:10px 12px;font-size:14px;font-weight:bold;cursor:pointer}
+.primary{background:var(--pink);color:white;width:100%;margin-top:12px}.smallgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.pet{border:1px solid #eee;border-radius:13px;padding:12px;margin-top:10px}.pill{display:inline-block;padding:5px 9px;border-radius:20px;background:#FBE3EF;font-size:12px}
+.qty{display:flex;align-items:center;gap:7px}.qty button{background:#FBE3EF;color:var(--pink);min-width:32px;padding:8px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.tabs button{background:#FBE3EF;color:var(--pink)}.tabs button.active{background:var(--pink);color:white}
+.section-title{margin-top:20px}.egg-row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
 footer{text-align:center;color:#777;font-size:12px;padding:20px}
 </style>
 </head>
 <body>
 <header>
 <h1>Pets Tracker</h1>
-<img src="982A013D-1A29-4803-AD03-C723F6758AF6.png" alt="Pets Tracker" style="width:90px;height:90px;object-fit:cover;border-radius:20px;margin-top:10px">
+<img class="hero-icon" src="./app-icon.png" alt="Pets Tracker app icon">
+<p>Track your Adopt Me! collection</p>
 </header>
 <main>
 <section class="card">
 <div class="stats">
-<div class="stat"><div class="big" id="found">142</div><div class="muted">Descubiertas</div></div>
-<div class="stat"><div class="big" id="left">708</div><div class="muted">Por descubrir</div></div>
+<div class="stat"><div class="big" id="found">0</div><div class="muted">Pets discovered</div></div>
+<div class="stat"><div class="big" id="left">0</div><div class="muted">Pets undiscovered</div></div>
 </div>
-<div class="row" style="margin-top:16px"><b>Progreso del índice</b><b id="percent">16,7%</b></div>
-<div class="progress"><div class="bar" id="mainbar"></div></div>
-<div class="muted">Progreso inicial: 142 de 850 mascotas.</div>
+<div class="row" style="margin-top:16px"><b>Pet index progress</b><b id="percent">0%</b></div>
+<div class="progress"><div class="bar" id="mainbar" style="width:0%"></div></div>
+<div class="muted" id="catalogTotal">Loading pet catalog...</div>
 </section>
-
+<section class="card"><h3>Index by rarity</h3><div id="rarities"></div></section>
 <section class="card">
-<h3>Índice por rareza</h3>
-<div id="rarities"></div>
-</section>
-
-<section class="card">
-<h3>Agregar una mascota</h3>
-<label>Nombre en español</label>
-<input id="es" placeholder="Ej. Perro">
-<label>Nombre en inglés</label>
-<input id="en" placeholder="Ej. Dog">
-<label>Rareza</label>
-<select id="rarity">
-<option>Legendaria</option><option>Ultra rara</option>
-<option>Rara</option><option>Poco común</option><option>Común</option>
-</select>
-<label>Cantidad que tenés</label>
-<div class="smallgrid">
-<div><label>Normales</label><input id="normal" type="number" min="0" value="0"></div>
-<div><label>Neones</label><input id="neon" type="number" min="0" value="0"></div>
-<div><label>Megas</label><input id="mega" type="number" min="0" value="0"></div>
+<h3>My Collection</h3>
+<div class="tabs">
+<button id="petsTab" class="active" onclick="showTab('pets')">Pets</button>
+<button id="eggsTab" onclick="showTab('eggs')">Eggs</button>
 </div>
-<label class="check"><input id="discovered" type="checkbox" checked> Ya la descubrí en el índice</label>
-<button class="primary" onclick="addPet()">Agregar mascota</button>
-</section>
-
-<section class="card">
-<div class="row"><h3>Mi colección</h3><span class="pill" id="petcount">0 mascotas</span></div>
-<input id="search" placeholder="Buscar mascota..." oninput="renderPets()">
+<div id="petsPanel">
+<input id="search" placeholder="Search pets..." oninput="renderPets()">
+<p class="muted">Each pet species counts once toward index progress. Normal, Neon and Mega Neon quantities are tracked separately.</p>
 <div id="pets"></div>
+</div>
+<div id="eggsPanel" hidden>
+<p class="muted">Keep your eggs in the same collection. Egg quantities are tracked separately and do not change the pet index percentage.</p>
+<label for="eggName">Egg name</label><input id="eggName" placeholder="e.g. Garden Egg">
+<label for="eggQty">Quantity</label><input id="eggQty" type="number" min="0" value="1">
+<button class="primary" onclick="addEgg()">Add egg</button>
+<div id="eggs"></div>
+</div>
 </section>
-<footer>Tu colección se guarda en este navegador.</footer>
+<section class="card">
+<h3>Backup</h3>
+<p class="muted">Download a copy of your pet and egg inventory.</p>
+<button class="primary" onclick="exportInventory()">Export Inventory</button>
+</section>
+<footer>Your collection is saved in this browser on this device. Export a backup regularly.</footer>
 </main>
-
 <script>
-const totals={"Legendaria":282,"Ultra rara":233,"Rara":165,"Poco común":104,"Común":66};
-const initial={"Legendaria":30,"Ultra rara":37,"Rara":31,"Poco común":26,"Común":18};
-let foundByRarity=JSON.parse(localStorage.getItem("foundByRarity")||"null")||{...initial};
-let pets=JSON.parse(localStorage.getItem("adoptPets")||"[]");
-
-function save(){
-localStorage.setItem("foundByRarity",JSON.stringify(foundByRarity));
-localStorage.setItem("adoptPets",JSON.stringify(pets));
-}
+const rarityNames={"Legendary":"Legendary","Ultra-Rare":"Ultra-Rare","Rare":"Rare","Uncommon":"Uncommon","Common":"Common"};
+const rarityOrder=["Legendary","Ultra-Rare","Rare","Uncommon","Common"];
+let catalog=[], inventory=JSON.parse(localStorage.getItem("petsTrackerInventoryV3")||"{}"), eggs=JSON.parse(localStorage.getItem("petsTrackerEggsV3")||"[]");
+const save=()=>{localStorage.setItem("petsTrackerInventoryV3",JSON.stringify(inventory));localStorage.setItem("petsTrackerEggsV3",JSON.stringify(eggs));};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function qty(id,type){return Math.max(0,Number(inventory[id]?.[type]||0));}
+function setQty(id,type,value){if(!inventory[id])inventory[id]={normal:0,neon:0,mega:0};inventory[id][type]=Math.max(0,Math.floor(Number(value)||0));save();update();renderPets();}
+function discovered(p){return qty(p.id,"normal")+qty(p.id,"neon")+qty(p.id,"mega")>0;}
 function update(){
-let found=Object.values(foundByRarity).reduce((a,b)=>a+b,0);
-let total=Object.values(totals).reduce((a,b)=>a+b,0);
-document.getElementById("found").textContent=found;
-document.getElementById("left").textContent=total-found;
-document.getElementById("percent").textContent=(found/total*100).toFixed(1).replace(".",",")+"%";
-document.getElementById("mainbar").style.width=(found/total*100)+"%";
-document.getElementById("rarities").innerHTML=Object.keys(totals).map(r=>
-`<div class="rarity"><div class="row"><b>${r}</b><span>${foundByRarity[r]}/${totals[r]}</span></div><div class="progress"><div class="bar" style="width:${foundByRarity[r]/totals[r]*100}%"></div></div></div>`
-).join("");
-}
-function addPet(){
-let es=document.getElementById("es").value.trim();
-let en=document.getElementById("en").value.trim();
-let r=document.getElementById("rarity").value;
-let discovered=document.getElementById("discovered").checked;
-if(!es||!en){alert("Completá los nombres en español e inglés.");return}
-if(discovered&&foundByRarity[r]>=totals[r]){alert("Ese grupo ya figura completo.");return}
-pets.push({es,en,r,
-normal:Math.max(0,+normal.value||0),
-neon:Math.max(0,+neon.value||0),
-mega:Math.max(0,+mega.value||0),discovered});
-if(discovered)foundByRarity[r]++;
-save();update();renderPets();
-["es","en"].forEach(id=>document.getElementById(id).value="");
-["normal","neon","mega"].forEach(id=>document.getElementById(id).value=0);
-document.getElementById("discovered").checked=true;
+ const total=catalog.length, found=catalog.filter(discovered).length, pct=total?found/total*100:0;
+ document.getElementById("found").textContent=found;document.getElementById("left").textContent=Math.max(0,total-found);
+ document.getElementById("percent").textContent=pct.toFixed(1)+"%";document.getElementById("mainbar").style.width=pct+"%";
+ document.getElementById("catalogTotal").textContent=`${found} of ${total} pet species discovered`;
+ document.getElementById("rarities").innerHTML=rarityOrder.map(r=>{const group=catalog.filter(p=>p.rarity===r),n=group.filter(discovered).length,v=group.length?n/group.length*100:0;return `<div class="rarity"><div class="row"><b>${rarityNames[r]}</b><span>${n}/${group.length} · ${v.toFixed(1)}%</span></div><div class="progress"><div class="bar" style="width:${v}%"></div></div></div>`}).join("");
 }
 function renderPets(){
-let q=document.getElementById("search").value.toLowerCase();
-let shown=pets.map((p,i)=>({...p,i})).filter(p=>(p.es+" "+p.en).toLowerCase().includes(q));
-document.getElementById("petcount").textContent=pets.length+" mascotas";
-document.getElementById("pets").innerHTML=shown.length?shown.map(p=>
-`<div class="pet"><div class="row"><div><b>${esc(p.es)}</b><br><span class="muted">${esc(p.en)}</span></div><div class="pet-actions"><button class="edit" onclick="editPet(${p.i})">Editar</button><button class="close" aria-label="Eliminar mascota" onclick="removePet(${p.i})">×</button></div></div><p><span class="pill">${esc(p.r)}</span></p><div class="muted">Normales: ${p.normal} · Neones: ${p.neon} · Megas: ${p.mega}</div><p class="muted">${p.discovered?"Descubierta en el índice":"Aún no descubierta"}</p></div>`
-).join(""):"<p class='muted'>Todavía no agregaste mascotas.</p>";
+ const q=document.getElementById("search").value.toLowerCase(),shown=catalog.filter(p=>(p.nameEn+" "+p.nameEs).toLowerCase().includes(q));
+ document.getElementById("pets").innerHTML=shown.map(p=>{const n=qty(p.id,"normal"),ne=qty(p.id,"neon"),m=qty(p.id,"mega"),total=n+ne+m;return `<article class="pet"><div class="row"><b>${esc(p.nameEn)}</b><span class="pill">${esc(rarityNames[p.rarity]||p.rarity)}</span></div><div class="smallgrid"><div><label>Normal</label><div class="qty"><button onclick="setQty('${p.id}','normal',${n-1})">−</button><b>${n}</b><button onclick="setQty('${p.id}','normal',${n+1})">+</button></div></div><div><label>Neon</label><div class="qty"><button onclick="setQty('${p.id}','neon',${ne-1})">−</button><b>${ne}</b><button onclick="setQty('${p.id}','neon',${ne+1})">+</button></div></div><div><label>Mega Neon</label><div class="qty"><button onclick="setQty('${p.id}','mega',${m-1})">−</button><b>${m}</b><button onclick="setQty('${p.id}','mega',${m+1})">+</button></div></div></div><div class="muted" style="margin-top:9px">Total owned: ${total} · ${total?"Discovered":"Not discovered yet"}</div></article>`}).join("")||"<p class='muted'>No pets found.</p>";
 }
-function editPet(i){
-let p=pets[i];
-let n=prompt("Cantidad de normales:",p.normal);if(n===null)return;
-let ne=prompt("Cantidad de neones:",p.neon);if(ne===null)return;
-let m=prompt("Cantidad de megas:",p.mega);if(m===null)return;
-p.normal=Math.max(0,parseInt(n)||0);
-p.neon=Math.max(0,parseInt(ne)||0);
-p.mega=Math.max(0,parseInt(m)||0);
-save();renderPets();
-}
-function removePet(i){
-if(!confirm("¿Querés eliminar esta mascota?"))return;
-let p=pets[i];if(p.discovered)foundByRarity[p.r]--;
-pets.splice(i,1);save();update();renderPets();
-}
-function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-update();renderPets();
+function showTab(which){document.getElementById("petsPanel").hidden=which!=="pets";document.getElementById("eggsPanel").hidden=which!=="eggs";document.getElementById("petsTab").classList.toggle("active",which==="pets");document.getElementById("eggsTab").classList.toggle("active",which==="eggs");}
+function addEgg(){const name=document.getElementById("eggName").value.trim(),amount=Math.max(0,Math.floor(Number(document.getElementById("eggQty").value)||0));if(!name){alert("Enter an egg name.");return;}const old=eggs.find(e=>e.name.toLowerCase()===name.toLowerCase());if(old)old.qty+=amount;else eggs.push({name,qty:amount});save();document.getElementById("eggName").value="";document.getElementById("eggQty").value=1;renderEggs();}
+function changeEgg(i,d){eggs[i].qty=Math.max(0,eggs[i].qty+d);save();renderEggs();}
+function removeEgg(i){eggs.splice(i,1);save();renderEggs();}
+function renderEggs(){document.getElementById("eggs").innerHTML=eggs.map((e,i)=>`<div class="pet egg-row"><b>${esc(e.name)}</b><div class="qty"><button onclick="changeEgg(${i},-1)">−</button><b>${e.qty}</b><button onclick="changeEgg(${i},1)">+</button><button onclick="removeEgg(${i})">×</button></div></div>`).join("")||"<p class='muted'>No eggs added yet.</p>";}
+function exportInventory(){const data={exportedAt:new Date().toISOString(),pets:inventory,eggs};const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="pets-tracker-inventory-backup.json";a.click();URL.revokeObjectURL(a.href);}
+async function init(){try{const res=await fetch("./pets.json");if(!res.ok)throw new Error();catalog=await res.json();update();renderPets();renderEggs();}catch(e){document.getElementById("catalogTotal").textContent="Could not load pets.json. Make sure it is in the same repository as index.html.";document.getElementById("pets").textContent="Catalog loading error.";}}
+init();
 </script>
 </body>
 </html>
